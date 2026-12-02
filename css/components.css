@@ -1,0 +1,188 @@
+/* ==========================================================================
+   components.css — Piezas reutilizables: botones, etiquetas, tarjetas...
+   ========================================================================== */
+
+/* --- Botones --- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-2);
+  min-height: 2.25rem;
+  padding: var(--s-2) var(--s-3);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  line-height: 1;
+  cursor: pointer;
+  transition:
+    background-color var(--dur-fast) var(--ease),
+    border-color var(--dur-fast) var(--ease),
+    transform var(--dur-fast) var(--ease);
+}
+
+.btn:hover {
+  border-color: var(--ink);
+}
+
+.btn:active {
+  transform: translate(1px, 1px);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn--primario {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.btn--primario:hover {
+  background: color-mix(in oklab, var(--accent) 85%, var(--ink));
+  border-color: color-mix(in oklab, var(--accent) 85%, var(--ink));
+}
+
+.btn--fantasma {
+  background: transparent;
+  border-color: transparent;
+}
+
+.btn--fantasma:hover {
+  background: color-mix(in oklab, var(--ink) 7%, transparent);
+  border-color: transparent;
+}
+
+/* Botón cuadrado solo con icono (necesita aria-label) */
+.btn--icono {
+  width: 2.25rem;
+  padding: 0;
+}
+
+/* --- Tecla de teclado --- */
+.kbd {
+  display: inline-block;
+  padding: 0 0.4em;
+  border: 1px solid var(--line-strong);
+  border-bottom-width: 2px;
+  border-radius: var(--radius);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  line-height: 1.6;
+  color: var(--ink-2);
+}
+
+/* --- Título de sección editorial (PRÓXIMOS, RACHA...) --- */
+.titulo-seccion {
+  padding-bottom: var(--s-2);
+  margin-bottom: var(--s-3);
+  border-bottom: var(--hairline);
+  font-family: var(--font-ui);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+/* --- Etiqueta de tipo de entrada: marca de margen + icono --- */
+.etiqueta {
+  --tipo: var(--tipo-tarea);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: var(--s-1) var(--s-2);
+  border-left: 3px solid var(--tipo);
+  background: color-mix(in oklab, var(--tipo) 8%, var(--surface));
+  font-size: var(--fs-sm);
+  color: var(--ink);
+}
+
+.etiqueta .icon {
+  color: var(--tipo);
+  width: 1em;
+  height: 1em;
+}
+
+.etiqueta--tarea   { --tipo: var(--tipo-tarea); }
+.etiqueta--nota    { --tipo: var(--tipo-nota); }
+.etiqueta--entrega { --tipo: var(--tipo-entrega); }
+.etiqueta--examen  { --tipo: var(--tipo-examen); }
+
+/* --- Tarjeta --- */
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  padding: var(--s-4);
+  border: var(--hairline);
+  border-radius: var(--radius);
+  background: var(--surface);
+  transition:
+    box-shadow var(--dur-fast) var(--ease),
+    transform var(--dur-fast) var(--ease);
+}
+
+.tarjeta:hover {
+  box-shadow: var(--shadow-paper);
+  transform: translate(-1px, -1px);
+}
+
+.tarjeta__titulo {
+  font-family: var(--font-display);
+  font-size: var(--fs-md);
+  font-variation-settings: "opsz" 36, "SOFT" 50;
+}
+
+.tarjeta__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--ink-2);
+}
+
+/* --- Leyenda del heatmap --- */
+.leyenda-heat {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-1);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--ink-2);
+}
+
+.leyenda-heat__caja {
+  width: 0.875rem;
+  height: 0.875rem;
+  border: var(--hairline);
+}
+
+.heat-0 { background: var(--heat-0); }
+.heat-1 { background: var(--heat-1); }
+.heat-2 { background: var(--heat-2); }
+.heat-3 { background: var(--heat-3); }
+.heat-4 { background: var(--heat-4); }
+
+/* --- Cifra grande en mono (rachas, totales) --- */
+.cifra {
+  font-family: var(--font-mono);
+  font-size: var(--fs-lg);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+/* --- Estado vacío --- */
+.vacio {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: var(--fs-md);
+  color: var(--ink-2);
+}

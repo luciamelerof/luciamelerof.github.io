@@ -1,0 +1,116 @@
+/* ==========================================================================
+   variables.css — Tokens de diseño: color, tipografía, espaciado y movimiento.
+   Modo claro por defecto. El oscuro se activa por preferencia del sistema
+   o a mano con el atributo data-theme="dark" en <html>.
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* --- Color: papel (modo claro) --- */
+  --bg: #F3EEE3;          /* fondo general */
+  --surface: #FAF7F0;     /* celdas, tarjetas, paneles */
+  --ink: #1E1A16;         /* texto principal */
+  --ink-2: #5C544A;       /* texto secundario */
+  --line: #D9D0C1;        /* retícula fina */
+  --line-strong: #BFB3A0; /* bordes de controles */
+  --accent: #B3361E;      /* bermellón: hoy, foco, exámenes */
+  --accent-ink: #FAF7F0;  /* texto sobre fondo de acento */
+
+  /* --- Tipos de entrada: tintas apagadas; solo el examen usa el acento --- */
+  --tipo-tarea: var(--ink-2);
+  --tipo-nota: #5E6B3A;
+  --tipo-entrega: #3E5468;
+  --tipo-examen: var(--accent);
+
+  /* --- Heatmap de commits: el acento mezclado con la superficie --- */
+  --heat-0: transparent;
+  --heat-1: color-mix(in oklab, var(--accent) 14%, var(--surface));
+  --heat-2: color-mix(in oklab, var(--accent) 32%, var(--surface));
+  --heat-3: color-mix(in oklab, var(--accent) 58%, var(--surface));
+  --heat-4: var(--accent);
+
+  /* --- Tipografía --- */
+  --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-ui: "Instrument Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.5rem;
+  --fs-xl: 2.25rem;
+  --fs-xxl: clamp(2.5rem, 2rem + 2.5vw, 4rem);
+
+  --lh-tight: 1.1;
+  --lh-base: 1.5;
+
+  /* --- Espaciado (escala de 4 px) --- */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.5rem;
+  --s-6: 2rem;
+  --s-7: 3rem;
+  --s-8: 4rem;
+
+  /* --- Forma --- */
+  --radius: 2px;
+  --hairline: 1px solid var(--line);
+  --shadow-paper: 2px 2px 0 var(--line-strong); /* sombra dura, como papel sobre papel */
+
+  /* --- Movimiento (< 200 ms) --- */
+  --dur-fast: 120ms;
+  --dur: 180ms;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  /* --- Layout --- */
+  --header-h: 3.5rem;
+  --aside-w: 18rem;
+  --maxw: 90rem;
+}
+
+/* --- Modo oscuro elegido a mano --- */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #14171C;
+  --surface: #1B1F26;
+  --ink: #ECE6DA;
+  --ink-2: #A39C90;
+  --line: #2E343D;
+  --line-strong: #444B56;
+  --accent: #EE7350;
+  --accent-ink: #14171C;
+  --tipo-nota: #A3B07A;
+  --tipo-entrega: #8FA6BC;
+  --shadow-paper: 2px 2px 0 #0B0D10;
+}
+
+/* --- Modo oscuro del sistema, salvo que el usuario haya elegido claro.
+       Los valores repiten el bloque anterior: CSS no permite reutilizarlos. --- */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #14171C;
+    --surface: #1B1F26;
+    --ink: #ECE6DA;
+    --ink-2: #A39C90;
+    --line: #2E343D;
+    --line-strong: #444B56;
+    --accent: #EE7350;
+    --accent-ink: #14171C;
+    --tipo-nota: #A3B07A;
+    --tipo-entrega: #8FA6BC;
+    --shadow-paper: 2px 2px 0 #0B0D10;
+  }
+}
+
+/* --- Sin animaciones si el sistema lo pide --- */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur: 0ms;
+  }
+}

@@ -1,0 +1,88 @@
+/* ==========================================================================
+   layout.css — Estructura general: cabecera, contenido principal y lateral.
+   ========================================================================== */
+
+.app {
+  min-height: 100dvh;
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+
+/* --- Cabecera fija arriba --- */
+.cabecera {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  height: var(--header-h);
+  display: flex;
+  align-items: center;
+  gap: var(--s-4);
+  padding-inline: var(--s-5);
+  background: var(--bg);
+  border-bottom: var(--hairline);
+}
+
+.cabecera__marca {
+  font-family: var(--font-display);
+  font-size: var(--fs-md);
+  font-variation-settings: "opsz" 36, "SOFT" 50;
+  text-decoration: none;
+  margin-right: auto; /* empuja las acciones a la derecha */
+}
+
+.cabecera__marca span {
+  color: var(--ink-2);
+}
+
+.cabecera__acciones {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+}
+
+/* --- Contenido: principal + columna lateral --- */
+.contenido {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--aside-w);
+  width: 100%;
+  max-width: var(--maxw);
+  margin-inline: auto;
+}
+
+.principal {
+  padding: var(--s-6) var(--s-5);
+  border-right: var(--hairline);
+}
+
+.lateral {
+  padding: var(--s-6) var(--s-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-6);
+}
+
+/* --- Tablet y móvil: una sola columna --- */
+@media (max-width: 1023px) {
+  .contenido {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .principal {
+    border-right: none;
+  }
+
+  .lateral {
+    border-top: var(--hairline);
+  }
+}
+
+@media (max-width: 639px) {
+  .cabecera {
+    padding-inline: var(--s-4);
+  }
+
+  .principal,
+  .lateral {
+    padding: var(--s-5) var(--s-4);
+  }
+}
