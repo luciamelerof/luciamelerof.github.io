@@ -1362,3 +1362,219 @@
     font-size: 0.625rem;
   }
 }
+
+/* ==========================================================================
+   Festivos
+   ========================================================================== */
+
+/* Mismo papel que el fin de semana, con el nombre en cursiva abajo */
+.celda.es-festivo:not([data-heat]),
+.dia__cabecera.es-festivo:not([data-heat]) {
+  background: color-mix(in oklab, var(--line) 30%, var(--surface));
+}
+
+.celda.es-festivo .celda__num {
+  font-style: italic;
+}
+
+.festivo-nombre {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: var(--fs-xs);
+  color: var(--ink-2);
+}
+
+.celda .festivo-nombre {
+  order: 99; /* siempre al final, debajo de las entradas */
+}
+
+.dia__cuerpo .festivo-nombre {
+  white-space: normal;
+}
+
+/* ==========================================================================
+   Paleta Ctrl+K
+   ========================================================================== */
+
+.paleta {
+  width: min(38rem, calc(100vw - 2rem));
+  margin-top: 12vh; /* más arriba que un diálogo normal */
+  padding: 0;
+  overflow: hidden;
+}
+
+.paleta__entrada {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  padding: var(--s-3) var(--s-4);
+  border-bottom: var(--hairline);
+}
+
+.paleta__entrada .icon {
+  color: var(--ink-2);
+}
+
+.paleta__entrada input {
+  flex: 1;
+  min-width: 0;
+  padding: var(--s-2) 0;
+  border: 0;
+  background: transparent;
+  font-size: var(--fs-md);
+}
+
+.paleta__entrada input:focus-visible {
+  outline: none; /* el recuadro entero ya indica dónde estás */
+}
+
+.paleta__lista {
+  max-height: 50vh;
+  overflow-y: auto;
+  padding: var(--s-2);
+  list-style: none;
+}
+
+.paleta__lista:empty {
+  display: none;
+}
+
+.paleta__grupo {
+  padding: var(--s-3) var(--s-2) var(--s-1);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+.paleta__vacio {
+  padding: var(--s-3) var(--s-2);
+  font-family: var(--font-display);
+  font-style: italic;
+  color: var(--ink-2);
+}
+
+.opcion {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  padding: var(--s-2) var(--s-3);
+  border-left: 2px solid transparent;
+  border-radius: var(--radius);
+  font-size: var(--fs-sm);
+  cursor: pointer;
+}
+
+.opcion > .icon {
+  width: 1rem;
+  height: 1rem;
+  color: var(--tipo);
+}
+
+.opcion[aria-selected="true"] {
+  border-left-color: var(--accent);
+  background: color-mix(in oklab, var(--ink) 6%, transparent);
+}
+
+.opcion__accion {
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.opcion__chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  padding: 0 0.4em;
+  border-left: 2px solid var(--tipo);
+  background: color-mix(in oklab, var(--tipo) 10%, transparent);
+  font-size: var(--fs-xs);
+}
+
+.opcion__chip .icon {
+  width: 0.9rem;
+  height: 0.9rem;
+  color: var(--tipo);
+}
+
+.opcion__titulo {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-weight: 500;
+}
+
+.opcion__fecha {
+  flex-shrink: 0;
+  font-size: var(--fs-xs);
+  color: var(--ink-2);
+}
+
+.paleta__ayuda {
+  padding: var(--s-4);
+  font-size: var(--fs-sm);
+  color: var(--ink-2);
+}
+
+.paleta__ayuda ul {
+  margin: var(--s-2) 0 var(--s-3);
+  padding-left: 1.2em;
+  color: var(--ink);
+  font-size: var(--fs-xs);
+}
+
+/* ==========================================================================
+   Cabecera y atajos
+   ========================================================================== */
+
+.cabecera__buscar .kbd {
+  margin-left: var(--s-1);
+}
+
+.atajos {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  font-size: var(--fs-sm);
+}
+
+.atajos div {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-3);
+}
+
+.atajos dt {
+  min-width: 4.5rem;
+}
+
+.atajos dd {
+  margin: 0;
+  color: var(--ink-2);
+}
+
+/* Los atajos de teclado no tienen sentido en pantallas táctiles pequeñas */
+@media (max-width: 639px) {
+  .solo-escritorio {
+    display: none;
+  }
+
+  .paleta {
+    margin-top: var(--s-4);
+  }
+
+  .opcion {
+    flex-wrap: wrap;
+  }
+}

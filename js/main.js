@@ -12,6 +12,10 @@ import {
   decorarDia, describirCommits, pintarCommitsDelDia,
   pintarPieCalendario, pintarRacha, pintarRepos,
 } from './vista-github.js';
+import { cargarFestivos, decorarFestivo, pintarFestivo, describirFestivo } from './festivos.js';
+import { crearPaleta } from './paleta.js';
+import { iniciarAtajos } from './atajos.js';
+import { descargarICS, leerEventosICS, tipoEventoMoodle } from './ics.js';
 import { iniciarTema, aviso, conservarFoco } from './ui.js';
 
 iniciarTema(document.querySelector('#boton-tema'));
@@ -24,11 +28,20 @@ const dialogoPanel = document.querySelector('#panel-dia');
 
 const calendario = crearCalendario(document.querySelector('#calendario'), {
   alSeleccionar: (iso) => panel.abrir(iso),
-  pintarCelda,
-  pintarDia,
-  decorarDia,
-  // La etiqueta accesible de cada día resume entradas y commits
-  describirDia: (iso) => describirDia(iso) + describirCommits(iso),
+  pintarCelda: (iso, contenedor) => {
+    pintarCelda(iso, contenedor);
+    pintarFestivo(iso, contenedor);
+  },
+  pintarDia: (iso, cuerpo) => {
+    pintarFestivo(iso, cuerpo);
+    pintarDia(iso, cuerpo);
+  },
+  decorarDia: (iso, boton, info) => {
+    decorarFestivo(iso, boton);
+    decorarDia(iso, boton, info);
+  },
+  // La etiqueta accesible de cada día resume festivo, entradas y commits
+  describirDia: (iso) => describirFestivo(iso) + describirDia(iso) + describirCommits(iso),
 });
 
 const panel = crearPanelDia(dialogoPanel, {
@@ -40,6 +53,33 @@ const panel = crearPanelDia(dialogoPanel, {
 const formulario = crearFormulario(document.querySelector('#dialogo-entrada'), {
   alBorrar: borrarConDeshacer,
 });
+
+/** Nueva entrada con el día por defecto (hoy o el día 1 del mes que se ve). */
+function nuevaEntrada() {
+  formulario.abrir({ fecha: calendario.fechaParaNueva() });
+}
+
+/** Lleva el calendario a un día y, salvo que se diga lo contrario, abre su panel. */
+function irADia(iso, { soloSeleccionar = false } = {}) {
+  calendario.seleccionar(iso);
+  if (!soloSeleccionar) panel.abrir(iso);
+}
+
+const paleta = crearPaleta(document.querySelector('#paleta'), {
+  fechaPorDefecto: () => calendario.fechaParaNueva(),
+  alAbrirDia: irADia,
+});
+
+iniciarAtajos({
+  abrirPaleta: paleta.abrir,
+  anterior: calendario.anterior,
+  siguiente: calendario.siguiente,
+  irAHoy: calendario.irAHoy,
+  nueva: nuevaEntrada,
+});
+
+// Los festivos llegan de un JSON: cuando están, se repinta el calendario
+cargarFestivos().then(() => conservarFoco(() => calendario.render()));
 
 pintarProximos(zonaProximos);
 
@@ -121,7 +161,11 @@ document.addEventListener('click', (evento) => {
   switch (control.dataset.accion) {
     case 'nueva':
       // Desde el panel o la semana se usa ese día; desde la cabecera, el día por defecto
-      formulario.abrir({ fecha: control.dataset.fechaNueva ?? calendario.fechaParaNueva() });
+      if (control.dataset.fechaNueva) formulario.abrir({ fecha: control.dataset.fechaNueva });
+      else nuevaEntrada();
+      break;
+    case 'paleta':
+      paleta.abrir();
       break;
     case 'editar':
       formulario.abrir({ id });
@@ -130,8 +174,7 @@ document.addEventListener('click', (evento) => {
       borrarConDeshacer(id);
       break;
     case 'abrir-dia':
-      calendario.seleccionar(control.dataset.dia);
-      panel.abrir(control.dataset.dia);
+      irADia(control.dataset.dia);
       break;
     // Otras acciones (hoy, anterior, cerrar...) las gestiona su propio módulo
   }
@@ -210,6 +253,51 @@ inputArchivo.addEventListener('change', async () => {
     aviso(`Copia restaurada: ${contar(nuevas.length)}.`);
   } catch (error) {
     aviso(error.message, { error: true });
+  }
+});
+
+// -----------------------------------------------------------------------------
+// Calendarios externos: exportar a Google Calendar e importar de Moodle
+// -----------------------------------------------------------------------------
+
+document.querySelector('#exportar-ics').addEventListener('click', () => {
+  const hoy = F.hoyISO();
+  const pendientes = E.todas().filter((e) => (e.tipo === 'examen' || e.tipo === 'entrega') && e.fecha >= hoy);
+  if (pendientes.length === 0) {
+    aviso('No hay exámenes ni entregas pendientes que exportar.');
+    return;
+  }
+  descargarICS(pendientes, `examenes-entregas-${hoy}.ics`);
+  aviso(`Exportados ${pendientes.length} exámenes y entregas.`);
+});
+
+const inputMoodle = document.querySelector('#archivo-moodle');
+document.querySelector('#importar-moodle').addEventListener('click', () => inputMoodle.click());
+
+inputMoodle.addEventListener('change', async () => {
+  const archivo = inputMoodle.files[0];
+  inputMoodle.value = '';
+  if (!archivo) return;
+
+  const eventos = leerEventosICS(await archivo.text());
+  if (eventos.length === 0) {
+    aviso('No se han encontrado eventos en ese archivo.', { error: true });
+    return;
+  }
+
+  const { nuevas, actualizadas } = E.importarExternas(
+    eventos.map((ev) => ({
+      ...ev,
+      tipo: tipoEventoMoodle(ev),
+      // Moodle a veces manda HTML en la descripción: se queda solo el texto
+      descripcion: ev.descripcion.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 1000),
+    })),
+    'moodle',
+  );
+  if (nuevas === 0 && actualizadas === 0) {
+    aviso('Moodle: ya tenías todo al día.');
+  } else {
+    aviso(`Moodle: ${contar(nuevas)} ${nuevas === 1 ? 'nueva' : 'nuevas'}, ${actualizadas} ${actualizadas === 1 ? 'actualizada' : 'actualizadas'}.`);
   }
 });
 

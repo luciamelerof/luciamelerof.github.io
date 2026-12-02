@@ -82,6 +82,33 @@ export function proximas(hoy, horizonte = 30) {
     .sort((a, b) => a.urgencia.dias - b.urgencia.dias || compararEntradas(a.entrada, b.entrada));
 }
 
+/** Quita tildes y mayúsculas para comparar textos. */
+function sinTildes(texto) {
+  return texto.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+}
+
+/**
+ * Busca en el título y las notas. Todas las palabras deben aparecer.
+ * Primero lo que está por venir (más cercano antes), luego lo pasado.
+ */
+export function buscar(consulta, hoy, limite = 8) {
+  const palabras = sinTildes(consulta).split(/\s+/).filter(Boolean);
+  if (palabras.length === 0) return [];
+
+  return entradas
+    .filter((e) => {
+      const texto = sinTildes(`${e.titulo} ${e.texto}`);
+      return palabras.every((p) => texto.includes(p));
+    })
+    .sort((a, b) => {
+      const futuroA = a.fecha >= hoy;
+      const futuroB = b.fecha >= hoy;
+      if (futuroA !== futuroB) return futuroA ? -1 : 1;
+      return futuroA ? a.fecha.localeCompare(b.fecha) : b.fecha.localeCompare(a.fecha);
+    })
+    .slice(0, limite);
+}
+
 // -----------------------------------------------------------------------------
 // Urgencia
 // -----------------------------------------------------------------------------
@@ -173,6 +200,47 @@ export function restaurar(entrada) {
   guardarYAvisar();
 }
 
+/**
+ * Importa eventos de otro calendario (Moodle). Si un evento ya se importó
+ * antes (mismo uid), se actualizan su título, día y hora, pero se respetan
+ * tus notas. Devuelve cuántas entradas son nuevas y cuántas se actualizaron.
+ * @param {Array<{uid, titulo, fecha, hora, descripcion, tipo}>} eventos
+ * @param {string} origen  p. ej. 'moodle'
+ */
+export function importarExternas(eventos, origen) {
+  let nuevas = 0;
+  let actualizadas = 0;
+  const ahora = new Date().toISOString();
+
+  for (const ev of eventos) {
+    const existente = entradas.find((e) => e.origen === origen && e.uidExterno === ev.uid);
+    if (existente) {
+      const cambia = existente.titulo !== ev.titulo || existente.fecha !== ev.fecha || existente.hora !== ev.hora;
+      if (cambia) {
+        Object.assign(existente, { titulo: ev.titulo, fecha: ev.fecha, hora: ev.hora, actualizada: ahora });
+        actualizadas++;
+      }
+    } else {
+      entradas.push(normalizar({
+        id: generarId(),
+        tipo: ev.tipo,
+        titulo: ev.titulo.slice(0, 200),
+        fecha: ev.fecha,
+        hora: ev.hora,
+        texto: ev.descripcion,
+        origen,
+        uidExterno: ev.uid,
+        creada: ahora,
+        actualizada: ahora,
+      }));
+      nuevas++;
+    }
+  }
+
+  if (nuevas || actualizadas) guardarYAvisar();
+  return { nuevas, actualizadas };
+}
+
 /** Sustituye todo (al importar una copia de seguridad). */
 export function reemplazarTodas(nuevas) {
   entradas = [...nuevas];
@@ -201,6 +269,8 @@ function normalizar(e) {
     limite: e.tipo === 'tarea' ? e.limite || null : null,
     texto: e.texto ?? '',
     hecha: e.tipo === 'tarea' ? Boolean(e.hecha) : false,
+    origen: e.origen ?? null,
+    uidExterno: e.uidExterno ?? null,
     creada: e.creada,
     actualizada: e.actualizada,
   };

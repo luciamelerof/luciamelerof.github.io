@@ -30,7 +30,12 @@
     <header class="cabecera">
       <a class="cabecera__marca" href="./">luciamelerof <span>· agenda</span></a>
       <div class="cabecera__acciones">
-        <button class="btn btn--primario" type="button" data-accion="nueva">
+        <button class="btn btn--fantasma cabecera__buscar" type="button" data-accion="paleta" aria-keyshortcuts="Control+K">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#search"></use></svg>
+          <span class="btn__texto">Añadir o buscar</span>
+          <kbd class="kbd solo-escritorio" aria-hidden="true">Ctrl K</kbd>
+        </button>
+        <button class="btn btn--primario" type="button" data-accion="nueva" aria-keyshortcuts="N">
           <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"></use></svg>
           <span class="btn__texto">Nueva entrada</span>
         </button>
@@ -88,6 +93,21 @@
           <div data-racha></div>
         </section>
 
+        <section aria-labelledby="t-calendarios">
+          <h2 id="t-calendarios" class="titulo-seccion">Otros calendarios</h2>
+          <div class="fila-botones">
+            <button id="exportar-ics" class="btn" type="button">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#calendar-days"></use></svg>
+              Exportar a Google (.ics)
+            </button>
+            <button id="importar-moodle" class="btn" type="button">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#graduation-cap"></use></svg>
+              Importar de Moodle (.ics)
+            </button>
+            <input id="archivo-moodle" type="file" accept="text/calendar,.ics" hidden>
+          </div>
+        </section>
+
         <section aria-labelledby="t-copia">
           <h2 id="t-copia" class="titulo-seccion">Copia de seguridad</h2>
           <div class="fila-botones">
@@ -101,6 +121,16 @@
             </button>
             <input id="archivo-importar" type="file" accept="application/json,.json" hidden>
           </div>
+        </section>
+
+        <section class="solo-escritorio" aria-labelledby="t-atajos">
+          <h2 id="t-atajos" class="titulo-seccion">Atajos</h2>
+          <dl class="atajos">
+            <div><dt><kbd class="kbd">Ctrl K</kbd></dt><dd>añadir o buscar</dd></div>
+            <div><dt><kbd class="kbd">N</kbd></dt><dd>nueva entrada</dd></div>
+            <div><dt><kbd class="kbd">T</kbd></dt><dd>ir a hoy</dd></div>
+            <div><dt><kbd class="kbd">←</kbd> <kbd class="kbd">→</kbd></dt><dd>mes anterior / siguiente</dd></div>
+          </dl>
         </section>
       </aside>
     </div>
@@ -203,6 +233,30 @@
         <button class="btn btn--primario" type="submit">Guardar</button>
       </div>
     </form>
+    <div class="avisos" role="status" aria-live="polite"></div>
+  </dialog>
+
+  <!-- Ctrl+K: añadir rápido y buscar -->
+  <dialog id="paleta" class="dialogo paleta" aria-label="Añadir o buscar">
+    <div class="paleta__entrada">
+      <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#search"></use></svg>
+      <input data-paleta="campo" type="text" role="combobox" aria-expanded="true"
+             aria-controls="paleta-lista" aria-autocomplete="list" autocomplete="off" spellcheck="false"
+             aria-label="Escribe una entrada nueva o busca"
+             placeholder="examen BD viernes 10:00 · o busca…">
+      <kbd class="kbd" aria-hidden="true">Esc</kbd>
+    </div>
+    <ul id="paleta-lista" class="paleta__lista" role="listbox" aria-label="Opciones" data-paleta="lista"></ul>
+    <div class="paleta__ayuda" data-paleta="ayuda">
+      <p>Escribe en lenguaje natural y pulsa <kbd class="kbd">Enter</kbd>:</p>
+      <ul class="mono">
+        <li>examen BD viernes 10:00</li>
+        <li>entrega proyecto 15/12</li>
+        <li>tarea repasar temas mañana</li>
+        <li>nota ideas para la web</li>
+      </ul>
+      <p>O escribe parte de un título para buscarlo.</p>
+    </div>
     <div class="avisos" role="status" aria-live="polite"></div>
   </dialog>
 

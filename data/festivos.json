@@ -1,0 +1,39 @@
+{
+  "descripcion": "Festivos nacionales, de Andalucía y locales de Granada capital. Actualizar cada año.",
+  "fuentes": [
+    "Decreto 101/2025 (BOJA 19/05/2025): festivos de Andalucía 2026",
+    "Decreto 84/2026 (BOJA 05/05/2026): festivos de Andalucía 2027",
+    "Resoluciones de fiestas locales de Andalucía 2026 y 2027 (BOJA)"
+  ],
+  "festivos": {
+    "2026-01-01": { "nombre": "Año Nuevo", "ambito": "nacional" },
+    "2026-01-02": { "nombre": "Día de la Toma", "ambito": "local" },
+    "2026-01-06": { "nombre": "Epifanía del Señor", "ambito": "nacional" },
+    "2026-02-28": { "nombre": "Día de Andalucía", "ambito": "autonomico" },
+    "2026-04-02": { "nombre": "Jueves Santo", "ambito": "nacional" },
+    "2026-04-03": { "nombre": "Viernes Santo", "ambito": "nacional" },
+    "2026-05-01": { "nombre": "Fiesta del Trabajo", "ambito": "nacional" },
+    "2026-06-04": { "nombre": "Corpus Christi", "ambito": "local" },
+    "2026-08-15": { "nombre": "Asunción de la Virgen", "ambito": "nacional" },
+    "2026-10-12": { "nombre": "Fiesta Nacional de España", "ambito": "nacional" },
+    "2026-11-02": { "nombre": "Todos los Santos (trasladado)", "ambito": "nacional" },
+    "2026-12-07": { "nombre": "Día de la Constitución (trasladado)", "ambito": "nacional" },
+    "2026-12-08": { "nombre": "Inmaculada Concepción", "ambito": "nacional" },
+    "2026-12-25": { "nombre": "Navidad", "ambito": "nacional" },
+
+    "2027-01-01": { "nombre": "Año Nuevo", "ambito": "nacional" },
+    "2027-01-06": { "nombre": "Epifanía del Señor", "ambito": "nacional" },
+    "2027-03-01": { "nombre": "Día de Andalucía (trasladado)", "ambito": "autonomico" },
+    "2027-03-25": { "nombre": "Jueves Santo", "ambito": "nacional" },
+    "2027-03-26": { "nombre": "Viernes Santo", "ambito": "nacional" },
+    "2027-05-01": { "nombre": "Fiesta del Trabajo", "ambito": "nacional" },
+    "2027-05-03": { "nombre": "Día de la Cruz", "ambito": "local" },
+    "2027-05-27": { "nombre": "Corpus Christi", "ambito": "local" },
+    "2027-08-16": { "nombre": "Asunción de la Virgen (trasladado)", "ambito": "nacional" },
+    "2027-10-12": { "nombre": "Fiesta Nacional de España", "ambito": "nacional" },
+    "2027-11-01": { "nombre": "Todos los Santos", "ambito": "nacional" },
+    "2027-12-06": { "nombre": "Día de la Constitución", "ambito": "nacional" },
+    "2027-12-08": { "nombre": "Inmaculada Concepción", "ambito": "nacional" },
+    "2027-12-25": { "nombre": "Navidad", "ambito": "nacional" }
+  }
+}

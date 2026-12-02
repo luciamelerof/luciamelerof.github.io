@@ -88,6 +88,9 @@ function validarEntradas(lista) {
       limite: RE_FECHA.test(e.limite) ? e.limite : null,
       texto: typeof e.texto === 'string' ? e.texto : '',
       hecha: e.hecha === true,
+      // Entradas importadas (de Moodle): de dónde vienen y su id original
+      origen: typeof e.origen === 'string' ? e.origen : null,
+      uidExterno: typeof e.uidExterno === 'string' ? e.uidExterno : null,
       creada: typeof e.creada === 'string' ? e.creada : new Date().toISOString(),
       actualizada: typeof e.actualizada === 'string' ? e.actualizada : new Date().toISOString(),
     }));
