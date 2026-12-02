@@ -305,3 +305,24 @@ inputMoodle.addEventListener('change', async () => {
 function contar(n) {
   return `${n} ${n === 1 ? 'entrada' : 'entradas'}`;
 }
+
+// -----------------------------------------------------------------------------
+// PWA: funcionamiento sin conexión, avisos de red y acceso directo
+// -----------------------------------------------------------------------------
+
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js').catch((error) => {
+    console.warn('No se pudo registrar el service worker:', error);
+  });
+}
+
+window.addEventListener('offline', () => aviso('Sin conexión. Ves los últimos datos guardados.'));
+window.addEventListener('online', () => aviso('Conexión recuperada.'));
+if (!navigator.onLine) aviso('Sin conexión. Ves los últimos datos guardados.');
+
+// Acceso directo "Nueva entrada" de la app instalada (manifest → shortcuts)
+const parametros = new URLSearchParams(location.search);
+if (parametros.get('accion') === 'nueva') {
+  history.replaceState(null, '', location.pathname); // limpia la URL
+  nuevaEntrada();
+}
