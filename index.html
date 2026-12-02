@@ -66,6 +66,14 @@
 
           <!-- calendario.js pinta aquí la vista de mes o de semana -->
           <div data-cal="cuerpo"></div>
+
+          <!-- Leyenda del heatmap y fecha de los datos -->
+          <div class="cal-pie" data-cal-pie></div>
+        </section>
+
+        <section class="repos" aria-labelledby="t-repos" data-zona="repos">
+          <h2 id="t-repos" class="titulo-seccion">Repositorios</h2>
+          <div data-repos></div>
         </section>
       </main>
 
@@ -76,8 +84,8 @@
         </section>
 
         <section aria-labelledby="t-racha">
-          <h2 id="t-racha" class="titulo-seccion">Racha</h2>
-          <p class="vacio">Sin datos de commits todavía.</p>
+          <h2 id="t-racha" class="titulo-seccion">Racha de commits</h2>
+          <div data-racha></div>
         </section>
 
         <section aria-labelledby="t-copia">
@@ -124,7 +132,7 @@
 
       <section class="panel__seccion" aria-labelledby="t-panel-commits">
         <h3 id="t-panel-commits" class="titulo-seccion">Commits</h3>
-        <p class="vacio">Sin datos de commits todavía.</p>
+        <div data-panel="commits"></div>
       </section>
     </div>
     <div class="avisos" role="status" aria-live="polite"></div>

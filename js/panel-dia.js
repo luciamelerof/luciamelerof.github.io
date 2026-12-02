@@ -5,11 +5,18 @@ import * as F from './fechas.js';
 import { crear } from './ui.js';
 import { tarjetaEntrada } from './vista-entradas.js';
 
-export function crearPanelDia(dialogo, { alCerrar }) {
+/**
+ * @param {HTMLDialogElement} dialogo
+ * @param {object} opciones
+ * @param {() => void} opciones.alCerrar
+ * @param {(iso: string, contenedor: HTMLElement) => void} opciones.pintarCommits
+ */
+export function crearPanelDia(dialogo, { alCerrar, pintarCommits = () => {} }) {
   const titulo = dialogo.querySelector('#panel-titulo');
   const diaSemana = dialogo.querySelector('[data-panel="dia-semana"]');
   const lista = dialogo.querySelector('[data-panel="entradas"]');
   const botonNueva = dialogo.querySelector('[data-accion="nueva"]');
+  const commits = dialogo.querySelector('[data-panel="commits"]');
   let diaAbierto = null;
 
   function pintar() {
@@ -25,6 +32,8 @@ export function crearPanelDia(dialogo, { alCerrar }) {
     } else {
       lista.replaceChildren(...entradas.map((e) => tarjetaEntrada(e, { detalle: true })));
     }
+
+    pintarCommits(diaAbierto, commits);
   }
 
   function abrir(iso) {

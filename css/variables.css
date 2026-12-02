@@ -23,12 +23,13 @@
   --tipo-entrega: #3E5468;
   --tipo-examen: var(--accent);
 
-  /* --- Heatmap de commits: el acento mezclado con la superficie --- */
+  /* --- Heatmap de commits: el acento mezclado con la superficie.
+         Tope del 55 % para que el texto de tinta siga pasando AA encima --- */
   --heat-0: transparent;
-  --heat-1: color-mix(in oklab, var(--accent) 14%, var(--surface));
-  --heat-2: color-mix(in oklab, var(--accent) 32%, var(--surface));
-  --heat-3: color-mix(in oklab, var(--accent) 58%, var(--surface));
-  --heat-4: var(--accent);
+  --heat-1: color-mix(in oklab, var(--accent) 12%, var(--surface));
+  --heat-2: color-mix(in oklab, var(--accent) 24%, var(--surface));
+  --heat-3: color-mix(in oklab, var(--accent) 38%, var(--surface));
+  --heat-4: color-mix(in oklab, var(--accent) 55%, var(--surface));
 
   /* --- Tipografía --- */
   --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;

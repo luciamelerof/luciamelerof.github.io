@@ -1153,3 +1153,212 @@
     padding: var(--s-4);
   }
 }
+
+/* ==========================================================================
+   GitHub: heatmap, commits, racha y repositorios
+   ========================================================================== */
+
+/* --- Heatmap: el fondo del día se tiñe según los commits --- */
+.celda,
+.dia__cabecera {
+  position: relative;
+}
+
+.celda[data-heat="1"], .dia__cabecera[data-heat="1"] { background: var(--heat-1); }
+.celda[data-heat="2"], .dia__cabecera[data-heat="2"] { background: var(--heat-2); }
+.celda[data-heat="3"], .dia__cabecera[data-heat="3"] { background: var(--heat-3); }
+.celda[data-heat="4"], .dia__cabecera[data-heat="4"] { background: var(--heat-4); }
+
+/* Número de commits en la esquina (en mono, como dato) */
+.contador-commits {
+  font-size: var(--fs-xs);
+  line-height: 1;
+  color: var(--ink);
+}
+
+.celda .contador-commits {
+  position: absolute;
+  top: var(--s-2);
+  right: var(--s-2);
+}
+
+/* En la semana: LUN ........ 4  30 (commits junto al número del día) */
+.dia__cabecera .contador-commits {
+  order: 1;
+  margin-left: auto;
+}
+
+.dia__cabecera .dia__num {
+  order: 2;
+}
+
+/* --- Pie del calendario: leyenda y fecha de los datos --- */
+.cal-pie {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-2) var(--s-4);
+  margin-top: var(--s-3);
+}
+
+.cal-pie__estado {
+  font-size: var(--fs-xs);
+  color: var(--ink-2);
+}
+
+/* --- Commits en el panel del día --- */
+.commits-repo + .commits-repo {
+  margin-top: var(--s-4);
+}
+
+.commits-repo__nombre {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  margin-bottom: var(--s-2);
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+}
+
+.commits-repo__nombre .icon {
+  width: 1rem;
+  height: 1rem;
+  color: var(--ink-2);
+}
+
+.commits-repo__total {
+  margin-left: auto;
+  font-size: var(--fs-xs);
+  color: var(--ink-2);
+}
+
+.commits-lista {
+  border-left: var(--hairline);
+  margin-left: 0.45rem;
+}
+
+.commit {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: baseline;
+  gap: var(--s-3);
+  padding: var(--s-1) 0 var(--s-1) var(--s-3);
+  font-size: var(--fs-sm);
+}
+
+.commit__sha {
+  font-size: var(--fs-xs);
+  color: var(--accent);
+}
+
+.commit__mensaje {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.commit__hora {
+  font-size: var(--fs-xs);
+  color: var(--ink-2);
+}
+
+/* --- Racha y cifras --- */
+.cifras {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+
+.cifras__fila {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s-3);
+}
+
+.cifras dd {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-1);
+  margin: 0;
+}
+
+.cifras__unidad {
+  min-width: 4.5em;
+  font-size: var(--fs-xs);
+  color: var(--ink-2);
+}
+
+.cifras__nota {
+  margin-top: var(--s-3);
+  font-size: var(--fs-sm);
+  color: var(--accent);
+}
+
+/* --- Repositorios --- */
+.repos {
+  margin-top: var(--s-7);
+}
+
+.repos__rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: var(--s-3);
+}
+
+.repo .tarjeta__titulo {
+  overflow-wrap: anywhere;
+}
+
+.repo__descripcion {
+  font-size: var(--fs-sm);
+  color: var(--ink-2);
+}
+
+.repo .tarjeta__meta {
+  margin-top: auto;
+}
+
+.repo__lenguaje {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+}
+
+/* Cuadradito con el color oficial del lenguaje en GitHub */
+.repo__lenguaje::before {
+  content: "";
+  width: 0.6em;
+  height: 0.6em;
+  background: var(--color-lenguaje);
+}
+
+.repo__marca {
+  padding: 0 0.4em;
+  border: var(--hairline);
+  border-radius: var(--radius);
+}
+
+.repo__estrellas {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25em;
+}
+
+.repo__estrellas .icon {
+  width: 1em;
+  height: 1em;
+}
+
+.repos__mas {
+  margin-top: var(--s-3);
+}
+
+@media (max-width: 639px) {
+  .celda .contador-commits {
+    top: 2px;
+    right: 3px;
+    font-size: 0.625rem;
+  }
+}

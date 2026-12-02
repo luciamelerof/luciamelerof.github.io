@@ -19,12 +19,14 @@ const CLAVE_VISTA = 'agenda.vista';
  * @param {(iso: string, contenedor: HTMLElement) => void} opciones.pintarCelda  rellena una celda del mes
  * @param {(iso: string, cuerpo: HTMLElement) => void} opciones.pintarDia  rellena un día de la semana
  * @param {(iso: string) => string} opciones.describirDia  texto extra para la etiqueta accesible
+ * @param {(iso: string, boton: HTMLElement, info: object) => void} opciones.decorarDia  heatmap de commits
  */
 export function crearCalendario(raiz, {
   alSeleccionar = () => {},
   pintarCelda = () => {},
   pintarDia = () => {},
   describirDia = () => '',
+  decorarDia = () => {},
 } = {}) {
   const el = {
     titulo: raiz.querySelector('[data-cal="titulo"]'),
@@ -176,6 +178,7 @@ export function crearCalendario(raiz, {
     boton.setAttribute('aria-label', boton.getAttribute('aria-label') + describirDia(iso));
 
     boton.append(numero, contenido);
+    decorarDia(iso, boton, { fueraDeMes });
     celda.append(boton);
     return celda;
   }
@@ -200,6 +203,8 @@ export function crearCalendario(raiz, {
       boton.innerHTML = `
         <span class="dia__nombre" aria-hidden="true">${F.DIAS_CORTOS[i]}</span>
         <span class="dia__num" aria-hidden="true">${F.partes(iso).dia}</span>`;
+
+      decorarDia(iso, boton, {});
 
       // Entradas del día. data-dia permite soltar aquí entradas arrastradas
       const cuerpo = crear('div', 'dia__cuerpo');

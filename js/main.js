@@ -7,23 +7,34 @@ import { crearCalendario } from './calendario.js';
 import { crearPanelDia } from './panel-dia.js';
 import { crearFormulario } from './formulario.js';
 import { pintarCelda, pintarDia, describirDia, pintarProximos } from './vista-entradas.js';
+import { cargarDatosGitHub } from './github.js';
+import {
+  decorarDia, describirCommits, pintarCommitsDelDia,
+  pintarPieCalendario, pintarRacha, pintarRepos,
+} from './vista-github.js';
 import { iniciarTema, aviso, conservarFoco } from './ui.js';
 
 iniciarTema(document.querySelector('#boton-tema'));
 
 const zonaProximos = document.querySelector('[data-proximos]');
+const zonaRacha = document.querySelector('[data-racha]');
+const zonaRepos = document.querySelector('[data-repos]');
+const piePagina = document.querySelector('[data-cal-pie]');
 const dialogoPanel = document.querySelector('#panel-dia');
 
 const calendario = crearCalendario(document.querySelector('#calendario'), {
   alSeleccionar: (iso) => panel.abrir(iso),
   pintarCelda,
   pintarDia,
-  describirDia,
+  decorarDia,
+  // La etiqueta accesible de cada día resume entradas y commits
+  describirDia: (iso) => describirDia(iso) + describirCommits(iso),
 });
 
 const panel = crearPanelDia(dialogoPanel, {
   // Al cerrar el panel, el foco vuelve al día del calendario
   alCerrar: () => calendario.enfocarSeleccionado(),
+  pintarCommits: pintarCommitsDelDia,
 });
 
 const formulario = crearFormulario(document.querySelector('#dialogo-entrada'), {
@@ -31,6 +42,25 @@ const formulario = crearFormulario(document.querySelector('#dialogo-entrada'), {
 });
 
 pintarProximos(zonaProximos);
+
+// -----------------------------------------------------------------------------
+// Datos de GitHub: se pinta primero el estado "cargando" y luego los datos
+// -----------------------------------------------------------------------------
+
+function pintarGitHub() {
+  pintarPieCalendario(piePagina);
+  pintarRacha(zonaRacha);
+  pintarRepos(zonaRepos);
+}
+
+pintarGitHub();
+cargarDatosGitHub().then(() => {
+  pintarGitHub();
+  conservarFoco(() => {
+    calendario.render();
+    panel.refrescar();
+  });
+});
 
 // -----------------------------------------------------------------------------
 // Cuando cambian las entradas, se repinta todo lo que las muestra
@@ -43,6 +73,25 @@ E.suscribir(({ error }) => {
     calendario.render();
     panel.refrescar();
     pintarProximos(zonaProximos);
+
+// -----------------------------------------------------------------------------
+// Datos de GitHub: se pinta primero el estado "cargando" y luego los datos
+// -----------------------------------------------------------------------------
+
+function pintarGitHub() {
+  pintarPieCalendario(piePagina);
+  pintarRacha(zonaRacha);
+  pintarRepos(zonaRepos);
+}
+
+pintarGitHub();
+cargarDatosGitHub().then(() => {
+  pintarGitHub();
+  conservarFoco(() => {
+    calendario.render();
+    panel.refrescar();
+  });
+});
   });
 
   // Si el control con foco desapareció (p. ej. al borrar), el foco se queda en el panel
