@@ -12,7 +12,20 @@ import * as F from './fechas.js';
 
 const CLAVE_VISTA = 'agenda.vista';
 
-export function crearCalendario(raiz, { alSeleccionar = () => {} } = {}) {
+/**
+ * @param {HTMLElement} raiz  sección que contiene la barra y el cuerpo del calendario
+ * @param {object} opciones
+ * @param {(iso: string) => void} opciones.alSeleccionar  al pulsar un día
+ * @param {(iso: string, contenedor: HTMLElement) => void} opciones.pintarCelda  rellena una celda del mes
+ * @param {(iso: string, cuerpo: HTMLElement) => void} opciones.pintarDia  rellena un día de la semana
+ * @param {(iso: string) => string} opciones.describirDia  texto extra para la etiqueta accesible
+ */
+export function crearCalendario(raiz, {
+  alSeleccionar = () => {},
+  pintarCelda = () => {},
+  pintarDia = () => {},
+  describirDia = () => '',
+} = {}) {
   const el = {
     titulo: raiz.querySelector('[data-cal="titulo"]'),
     subtitulo: raiz.querySelector('[data-cal="subtitulo"]'),
@@ -155,9 +168,12 @@ export function crearCalendario(raiz, { alSeleccionar = () => {} } = {}) {
       numero.append(mesCorto);
     }
 
-    // Hueco para commits y entradas (fases 4 y 6)
+    // Marcas de entradas (y commits en la fase 6). Se ocultan al lector de
+    // pantalla porque el resumen ya va en la etiqueta del botón.
     const contenido = crear('span', 'celda__contenido');
     contenido.setAttribute('aria-hidden', 'true');
+    pintarCelda(iso, contenido);
+    boton.setAttribute('aria-label', boton.getAttribute('aria-label') + describirDia(iso));
 
     boton.append(numero, contenido);
     celda.append(boton);
@@ -185,8 +201,11 @@ export function crearCalendario(raiz, { alSeleccionar = () => {} } = {}) {
         <span class="dia__nombre" aria-hidden="true">${F.DIAS_CORTOS[i]}</span>
         <span class="dia__num" aria-hidden="true">${F.partes(iso).dia}</span>`;
 
-      // Hueco para las entradas del día (fase 4)
+      // Entradas del día. data-dia permite soltar aquí entradas arrastradas
       const cuerpo = crear('div', 'dia__cuerpo');
+      cuerpo.dataset.dia = iso;
+      pintarDia(iso, cuerpo);
+      boton.setAttribute('aria-label', boton.getAttribute('aria-label') + describirDia(iso));
 
       celda.append(boton, cuerpo);
       fila.append(celda);
@@ -240,6 +259,8 @@ export function crearCalendario(raiz, { alSeleccionar = () => {} } = {}) {
     anterior: () => mover(-1),
     siguiente: () => mover(1),
     irAHoy: () => seleccionar(F.hoyISO()),
+    seleccionar: (iso) => seleccionar(iso),
+    enfocarSeleccionado: () => el.cuerpo.querySelector('[tabindex="0"]')?.focus(),
     cambiarVista(vista) {
       estado.vista = vista;
       guardarVista(vista);
@@ -247,6 +268,20 @@ export function crearCalendario(raiz, { alSeleccionar = () => {} } = {}) {
     },
     get seleccionado() {
       return estado.seleccionado;
+    },
+    /**
+     * Día por defecto para una entrada nueva creada sin elegir día:
+     * hoy si se está viendo el periodo actual; si no, el día 1 del mes
+     * que se ve (o el lunes, en la vista de semana).
+     */
+    fechaParaNueva() {
+      const hoy = F.hoyISO();
+      if (estado.vista === 'mes') {
+        const mesVisible = estado.seleccionado.slice(0, 7); // 'AAAA-MM'
+        return hoy.startsWith(mesVisible) ? hoy : `${mesVisible}-01`;
+      }
+      const lunes = F.inicioSemana(estado.seleccionado);
+      return lunes === F.inicioSemana(hoy) ? hoy : lunes;
     },
     render,
   };

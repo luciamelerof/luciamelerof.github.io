@@ -64,6 +64,11 @@ textarea {
   color: inherit;
 }
 
+/* hidden siempre oculta, aunque el elemento tenga otro display */
+[hidden] {
+  display: none !important;
+}
+
 ul[role="list"],
 ol[role="list"] {
   list-style: none;

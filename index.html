@@ -30,6 +30,10 @@
     <header class="cabecera">
       <a class="cabecera__marca" href="./">luciamelerof <span>· agenda</span></a>
       <div class="cabecera__acciones">
+        <button class="btn btn--primario" type="button" data-accion="nueva">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"></use></svg>
+          <span class="btn__texto">Nueva entrada</span>
+        </button>
         <button id="boton-tema" class="btn btn--fantasma btn--icono" type="button" aria-label="Modo oscuro" aria-pressed="false">
           <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#moon"></use></svg>
         </button>
@@ -38,7 +42,7 @@
 
     <div class="contenido">
       <main class="principal" id="principal">
-        <section id="calendario" class="calendario" aria-label="Calendario">
+        <section id="calendario" class="calendario" aria-label="Calendario" data-zona="calendario">
           <div class="cal-barra">
             <div>
               <h1 id="cal-titulo" class="cal-titulo" data-cal="titulo" aria-live="polite"></h1>
@@ -66,17 +70,136 @@
       </main>
 
       <aside class="lateral" aria-label="Resumen">
-        <section aria-labelledby="t-proximos">
+        <section aria-labelledby="t-proximos" data-zona="proximos">
           <h2 id="t-proximos" class="titulo-seccion">Próximos</h2>
-          <p class="vacio">Nada pendiente por ahora.</p>
+          <div data-proximos></div>
         </section>
+
         <section aria-labelledby="t-racha">
           <h2 id="t-racha" class="titulo-seccion">Racha</h2>
           <p class="vacio">Sin datos de commits todavía.</p>
         </section>
+
+        <section aria-labelledby="t-copia">
+          <h2 id="t-copia" class="titulo-seccion">Copia de seguridad</h2>
+          <div class="fila-botones">
+            <button id="exportar" class="btn" type="button">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#download"></use></svg>
+              Exportar
+            </button>
+            <button id="importar" class="btn" type="button">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#upload"></use></svg>
+              Importar
+            </button>
+            <input id="archivo-importar" type="file" accept="application/json,.json" hidden>
+          </div>
+        </section>
       </aside>
     </div>
   </div>
+
+  <!-- Panel lateral de un día -->
+  <dialog id="panel-dia" class="panel" aria-labelledby="panel-titulo" data-zona="panel">
+    <div class="panel__marco">
+      <header class="panel__cabecera">
+        <div>
+          <p class="panel__dia mono" data-panel="dia-semana"></p>
+          <h2 id="panel-titulo" class="panel__titulo"></h2>
+        </div>
+        <button class="btn btn--fantasma btn--icono" type="button" data-accion="cerrar" aria-label="Cerrar">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#x"></use></svg>
+        </button>
+      </header>
+
+      <section class="panel__seccion" aria-labelledby="t-panel-entradas">
+        <div class="panel__seccion-cabecera">
+          <h3 id="t-panel-entradas" class="titulo-seccion">Entradas</h3>
+          <button class="btn" type="button" data-accion="nueva">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"></use></svg>
+            Nueva
+          </button>
+        </div>
+        <div class="panel__lista" data-panel="entradas"></div>
+      </section>
+
+      <section class="panel__seccion" aria-labelledby="t-panel-commits">
+        <h3 id="t-panel-commits" class="titulo-seccion">Commits</h3>
+        <p class="vacio">Sin datos de commits todavía.</p>
+      </section>
+    </div>
+    <div class="avisos" role="status" aria-live="polite"></div>
+  </dialog>
+
+  <!-- Formulario para crear y editar entradas -->
+  <dialog id="dialogo-entrada" class="dialogo" aria-labelledby="form-titulo">
+    <form class="form" novalidate>
+      <h2 id="form-titulo" class="dialogo__titulo">Nueva entrada</h2>
+
+      <fieldset class="tipos">
+        <legend class="form__etiqueta">Tipo</legend>
+        <label class="tipo-opcion tipo--tarea">
+          <input type="radio" name="tipo" value="tarea" checked>
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#square-check"></use></svg>
+          Tarea
+        </label>
+        <label class="tipo-opcion tipo--nota">
+          <input type="radio" name="tipo" value="nota">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#notebook-pen"></use></svg>
+          Nota
+        </label>
+        <label class="tipo-opcion tipo--entrega">
+          <input type="radio" name="tipo" value="entrega">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#package"></use></svg>
+          Entrega
+        </label>
+        <label class="tipo-opcion tipo--examen">
+          <input type="radio" name="tipo" value="examen">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#graduation-cap"></use></svg>
+          Examen
+        </label>
+      </fieldset>
+
+      <label class="campo">
+        <span class="form__etiqueta">Título</span>
+        <input name="titulo" type="text" required maxlength="120" autocomplete="off">
+      </label>
+
+      <div class="form__fila">
+        <label class="campo">
+          <span class="form__etiqueta">Día</span>
+          <input name="fecha" type="date" required>
+        </label>
+        <label class="campo">
+          <span class="form__etiqueta">Hora <span class="form__opcional">(opcional)</span></span>
+          <input name="hora" type="time">
+        </label>
+      </div>
+
+      <label class="campo" data-solo="tarea">
+        <span class="form__etiqueta">Fecha límite <span class="form__opcional">(opcional)</span></span>
+        <input name="limite" type="date">
+      </label>
+
+      <label class="campo">
+        <span class="form__etiqueta">Notas <span class="form__opcional">(opcional)</span></span>
+        <textarea name="texto" rows="4" aria-describedby="ayuda-markdown"></textarea>
+        <span id="ayuda-markdown" class="form__ayuda">Admite **negrita**, *cursiva*, `código`, listas con - y [enlaces](https://…).</span>
+      </label>
+
+      <div class="form__acciones">
+        <button class="btn btn--fantasma form__borrar" type="button" data-accion="borrar-form">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#trash-2"></use></svg>
+          Borrar
+        </button>
+        <button class="btn" type="button" data-accion="cancelar">Cancelar</button>
+        <button class="btn btn--primario" type="submit">Guardar</button>
+      </div>
+    </form>
+    <div class="avisos" role="status" aria-live="polite"></div>
+  </dialog>
+
+  <!-- Avisos breves (se anuncian a lectores de pantalla) -->
+  <div class="avisos" role="status" aria-live="polite"></div>
 
   <script type="module" src="js/main.js"></script>
 </body>
