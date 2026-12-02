@@ -24,17 +24,6 @@
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/components.css">
-
-  <!-- Estilos SOLO de la carta de estilos de la fase 2. Se borran en la fase 3. -->
-  <style>
-    .muestras { display: grid; grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); gap: var(--s-3); }
-    .muestra { border: var(--hairline); background: var(--surface); }
-    .muestra__color { height: 4rem; border-bottom: var(--hairline); }
-    .muestra__texto { padding: var(--s-2); font-size: var(--fs-xs); }
-    .bloque { margin-top: var(--s-7); }
-    .fila { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3); }
-    .tarjetas { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: var(--s-4); }
-  </style>
 </head>
 <body>
   <div class="app">
@@ -49,111 +38,41 @@
 
     <div class="contenido">
       <main class="principal" id="principal">
-        <h1>Diciembre 2026</h1>
-        <p class="mono" style="color: var(--ink-2); margin-top: var(--s-2);">Carta de estilos · fase 2</p>
+        <section id="calendario" class="calendario" aria-label="Calendario">
+          <div class="cal-barra">
+            <div>
+              <h1 id="cal-titulo" class="cal-titulo" data-cal="titulo" aria-live="polite"></h1>
+              <p class="cal-subtitulo mono" data-cal="subtitulo"></p>
+            </div>
 
-        <section class="bloque" aria-labelledby="t-paleta">
-          <h2 id="t-paleta" class="titulo-seccion">Paleta</h2>
-          <div class="muestras">
-            <div class="muestra"><div class="muestra__color" style="background: var(--bg)"></div><div class="muestra__texto mono">--bg</div></div>
-            <div class="muestra"><div class="muestra__color" style="background: var(--surface)"></div><div class="muestra__texto mono">--surface</div></div>
-            <div class="muestra"><div class="muestra__color" style="background: var(--ink)"></div><div class="muestra__texto mono">--ink</div></div>
-            <div class="muestra"><div class="muestra__color" style="background: var(--ink-2)"></div><div class="muestra__texto mono">--ink-2</div></div>
-            <div class="muestra"><div class="muestra__color" style="background: var(--line)"></div><div class="muestra__texto mono">--line</div></div>
-            <div class="muestra"><div class="muestra__color" style="background: var(--accent)"></div><div class="muestra__texto mono">--accent</div></div>
+            <div class="cal-controles">
+              <div class="segmentado" role="group" aria-label="Vista">
+                <button type="button" data-vista="mes" aria-pressed="true">Mes</button>
+                <button type="button" data-vista="semana" aria-pressed="false">Semana</button>
+              </div>
+              <button class="btn" type="button" data-accion="hoy">Hoy</button>
+              <button class="btn btn--icono" type="button" data-accion="anterior" aria-label="Mes anterior">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chevron-left"></use></svg>
+              </button>
+              <button class="btn btn--icono" type="button" data-accion="siguiente" aria-label="Mes siguiente">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chevron-right"></use></svg>
+              </button>
+            </div>
           </div>
-        </section>
 
-        <section class="bloque" aria-labelledby="t-tipografia">
-          <h2 id="t-tipografia" class="titulo-seccion">Tipografía</h2>
-          <h2>Lunes, 14 de diciembre</h2>
-          <h3 style="margin-top: var(--s-3);">Examen de Bases de Datos</h3>
-          <p style="margin-top: var(--s-3); max-width: 60ch;">Instrument Sans para la interfaz y los textos de las entradas: repasar normalización, vistas y procedimientos almacenados antes del viernes.</p>
-          <p class="mono" style="margin-top: var(--s-3); font-size: var(--fs-sm);">a3f9c21 · feat: vista semanal · 4 commits · 10:00</p>
-        </section>
-
-        <section class="bloque" aria-labelledby="t-botones">
-          <h2 id="t-botones" class="titulo-seccion">Botones</h2>
-          <div class="fila">
-            <button class="btn btn--primario" type="button">
-              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"></use></svg>
-              Nueva entrada
-            </button>
-            <button class="btn" type="button">Hoy</button>
-            <button class="btn btn--icono" type="button" aria-label="Mes anterior">
-              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chevron-left"></use></svg>
-            </button>
-            <button class="btn btn--icono" type="button" aria-label="Mes siguiente">
-              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chevron-right"></use></svg>
-            </button>
-            <button class="btn btn--fantasma" type="button">
-              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#search"></use></svg>
-              Buscar <span class="kbd">Ctrl K</span>
-            </button>
-          </div>
-        </section>
-
-        <section class="bloque" aria-labelledby="t-entradas">
-          <h2 id="t-entradas" class="titulo-seccion">Tipos de entrada</h2>
-          <div class="fila">
-            <span class="etiqueta etiqueta--tarea"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#square-check"></use></svg>Tarea</span>
-            <span class="etiqueta etiqueta--nota"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#notebook-pen"></use></svg>Nota</span>
-            <span class="etiqueta etiqueta--entrega"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#package"></use></svg>Entrega</span>
-            <span class="etiqueta etiqueta--examen"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#graduation-cap"></use></svg>Examen</span>
-          </div>
-        </section>
-
-        <section class="bloque" aria-labelledby="t-heat">
-          <h2 id="t-heat" class="titulo-seccion">Heatmap de commits</h2>
-          <div class="leyenda-heat">
-            <span>menos</span>
-            <span class="leyenda-heat__caja heat-0"></span>
-            <span class="leyenda-heat__caja heat-1"></span>
-            <span class="leyenda-heat__caja heat-2"></span>
-            <span class="leyenda-heat__caja heat-3"></span>
-            <span class="leyenda-heat__caja heat-4"></span>
-            <span>más</span>
-          </div>
-        </section>
-
-        <section class="bloque" aria-labelledby="t-repos">
-          <h2 id="t-repos" class="titulo-seccion">Repositorios</h2>
-          <div class="tarjetas">
-            <article class="tarjeta">
-              <h3 class="tarjeta__titulo"><a href="https://github.com/luciamelerof">luciamelerof.github.io</a></h3>
-              <p>Agenda personal con commits, repos, tareas y exámenes.</p>
-              <div class="tarjeta__meta"><span>JavaScript</span><span>hace 2 h</span></div>
-            </article>
-            <article class="tarjeta">
-              <h3 class="tarjeta__titulo"><a href="https://github.com/luciamelerof">proyecto-intermodular</a></h3>
-              <p>Proyecto de 2º DAW.</p>
-              <div class="tarjeta__meta"><span>PHP</span><span>ayer</span></div>
-            </article>
-          </div>
-        </section>
-
-        <section class="bloque" aria-labelledby="t-vacio">
-          <h2 id="t-vacio" class="titulo-seccion">Estado vacío</h2>
-          <p class="vacio">Aún no hay commits que mostrar. El próximo volcado llega en unas horas.</p>
+          <!-- calendario.js pinta aquí la vista de mes o de semana -->
+          <div data-cal="cuerpo"></div>
         </section>
       </main>
 
       <aside class="lateral" aria-label="Resumen">
         <section aria-labelledby="t-proximos">
           <h2 id="t-proximos" class="titulo-seccion">Próximos</h2>
-          <div class="fila" style="flex-direction: column; align-items: flex-start;">
-            <span class="etiqueta etiqueta--examen"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#graduation-cap"></use></svg>Examen BD · <span class="mono">2 d</span></span>
-            <span class="etiqueta etiqueta--entrega"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#package"></use></svg>Entrega PFG · <span class="mono">13 d</span></span>
-          </div>
+          <p class="vacio">Nada pendiente por ahora.</p>
         </section>
         <section aria-labelledby="t-racha">
           <h2 id="t-racha" class="titulo-seccion">Racha</h2>
-          <div class="fila" style="justify-content: space-between;">
-            <span>actual</span><span class="cifra">04</span>
-          </div>
-          <div class="fila" style="justify-content: space-between; margin-top: var(--s-2);">
-            <span>máxima</span><span class="cifra">17</span>
-          </div>
+          <p class="vacio">Sin datos de commits todavía.</p>
         </section>
       </aside>
     </div>
