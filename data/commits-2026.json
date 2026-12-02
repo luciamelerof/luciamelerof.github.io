@@ -1,0 +1,1172 @@
+{
+  "anio": 2026,
+  "dias": {
+    "2026-06-01": [
+      {
+        "repo": "GestorAlquiler_Lucia",
+        "sha": "1adbff2",
+        "mensaje": "feat: añado mi script de SQL",
+        "hora": "12:36",
+        "url": "https://github.com/luciamelerof/GestorAlquiler_Lucia/commit/1adbff25df40675aa01d4e63a1020cb594ebba52"
+      },
+      {
+        "repo": "GestorAlquiler_Lucia",
+        "sha": "2d8c44d",
+        "mensaje": "feat: añado mis clases Model al proyecto",
+        "hora": "12:38",
+        "url": "https://github.com/luciamelerof/GestorAlquiler_Lucia/commit/2d8c44d9febd0e4745dc7d50b6c428f9a1db87b2"
+      },
+      {
+        "repo": "GestorAlquiler_Lucia",
+        "sha": "2eb0b73",
+        "mensaje": "feat: añado las interfaces DAO, ConexionDB con BD rentacar y DTO",
+        "hora": "12:39",
+        "url": "https://github.com/luciamelerof/GestorAlquiler_Lucia/commit/2eb0b73f3a90975faae3c39e391b0ef04164dd84"
+      },
+      {
+        "repo": "GestorAlquiler_Lucia",
+        "sha": "ff07740",
+        "mensaje": "feat: añado ventana Login y Registro",
+        "hora": "12:42",
+        "url": "https://github.com/luciamelerof/GestorAlquiler_Lucia/commit/ff07740c2242641eea2161dbf280bd7bf855ee27"
+      },
+      {
+        "repo": "GestorAlquiler_Lucia",
+        "sha": "22d0cf6",
+        "mensaje": "feat: añado Clase Principal Main",
+        "hora": "12:43",
+        "url": "https://github.com/luciamelerof/GestorAlquiler_Lucia/commit/22d0cf6623016a3938abb42fdfa36acab80348b4"
+      },
+      {
+        "repo": "GestorAlquiler_Lucia",
+        "sha": "4516ce9",
+        "mensaje": "cambio: añado el contenido del Main",
+        "hora": "12:45",
+        "url": "https://github.com/luciamelerof/GestorAlquiler_Lucia/commit/4516ce9d10c6b5e8abf6dbd8444177093078273e"
+      }
+    ],
+    "2026-06-05": [
+      {
+        "repo": "GestorAlquiler_Lucia",
+        "sha": "5b25a28",
+        "mensaje": "Añadir ventana de Registro con formulario",
+        "hora": "11:41",
+        "url": "https://github.com/luciamelerof/GestorAlquiler_Lucia/commit/5b25a28cbd74433c4952c9fc51524eda5b1b7820"
+      },
+      {
+        "repo": "GestorAlquiler_Lucia",
+        "sha": "eaf8389",
+        "mensaje": "Añadir VentanaPrincipal con navegación lateral",
+        "hora": "11:43",
+        "url": "https://github.com/luciamelerof/GestorAlquiler_Lucia/commit/eaf838967d3b54ae06530b15db0aa0d0f01297d1"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "867fb86",
+        "mensaje": "Initial commit",
+        "hora": "13:11",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/867fb86e2dc8b92163950045a12614a915c377e3"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "16409a5",
+        "mensaje": "Estructura inicial del proyecto + prueba Main",
+        "hora": "13:16",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/16409a53649fd81450684f6a6c7ad3be41d3b708"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "e76c96f",
+        "mensaje": "Añado el script SQL de la base de datos rentacar",
+        "hora": "13:24",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/e76c96f690f9c075f72592f38725d47050330ffc"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "3c7cc8a",
+        "mensaje": "Creacion de las clases en model",
+        "hora": "13:27",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/3c7cc8a80d7a78dc7baccecc7dd6cf3991f423fc"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "85bc611",
+        "mensaje": "Creo la Conexion con la BD rentacar",
+        "hora": "13:28",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/85bc611b28c381f58377c0a39728fffbda396383"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "be8fb9a",
+        "mensaje": "Añado interfaces siguiendo patrón DAO y clase AlquilerDTO",
+        "hora": "13:30",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/be8fb9a09ab04228f443cc236413019d247f4740"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "d3c04e9",
+        "mensaje": "Añado UsuarioDAOImpl con BCrypt y gestión de transacciones",
+        "hora": "13:35",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/d3c04e9374177bde17ff103208f5cbe47bcf2494"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "eae7ca9",
+        "mensaje": "Añado VehiculoDAOImpl con CRUD completo",
+        "hora": "13:36",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/eae7ca93c25926dd0b575ec8b5e1ee1b38555aaa"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "b2b05f2",
+        "mensaje": "Añado AlquilerDAOImpl con transacciones y JOIN",
+        "hora": "13:37",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/b2b05f26c37d64168fcfe3f1c0f1b833369a9952"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "475304b",
+        "mensaje": "Añado ventana de Login con validación BCrypt",
+        "hora": "13:38",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/475304bae5b15d39a1b18461cd2ce383d5e1d394"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "9b06b54",
+        "mensaje": "Añado ventana de Registro con formulario dinámico Description: Reg",
+        "hora": "13:43",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/9b06b5489c84458e84f58bfd1040f26d29f50291"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "930ceb0",
+        "mensaje": "Añado VentanaPrincipal con dashboard completo",
+        "hora": "13:46",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/930ceb00828a8a6d411bcda525920d35512d0726"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "f677311",
+        "mensaje": "Añado Main.java y corrige autenticación de usuarios",
+        "hora": "13:56",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/f677311cd13833ca94232b54bdceaf4634478e28"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "435e852",
+        "mensaje": "Añado integración con ExchangeRate-API para conversión de divisas",
+        "hora": "14:03",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/435e85252cd3c85a003acac8f8fee5adc32ef87a"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "d2c9577",
+        "mensaje": "Documentación del proyecto formato MD",
+        "hora": "14:10",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/d2c9577401426d1e057016fd5e3ca832c3319dea"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "a82d73d",
+        "mensaje": "Restringe permisos de eliminación según rol del usuario",
+        "hora": "14:15",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/a82d73d19106a5f46724d9753e17bd4d3b0c0c17"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "c40b809",
+        "mensaje": "Corregir diseño de interfaz y guardado en alquileres",
+        "hora": "15:17",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/c40b809d601d8c7b45eefe18362e3a7287fa24e2"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "5029d7e",
+        "mensaje": "Detalles de interfaz / solución a error en cambiar contraseña",
+        "hora": "15:30",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/5029d7ef32acd55267d58d479efd7e5590cf59f6"
+      }
+    ],
+    "2026-06-07": [
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "aa08678",
+        "mensaje": "Restringir acceso al módulo Usuarios según el rol",
+        "hora": "11:37",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/aa0867816bdd3e5bcd3287bcf1d63b5dc42870a6"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "091293b",
+        "mensaje": "Corregir acumulación de ListSelectionListeners al cambiar de módulo",
+        "hora": "11:42",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/091293be080056c361d814da2a54f676bac0f2e9"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "d7de1b1",
+        "mensaje": "Rellenar IDs al seleccionar alquiler en el formulario",
+        "hora": "11:45",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/d7de1b1022923d9be917fa207f9521a0bde51ffa"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "af71644",
+        "mensaje": "Extraer colores repetidos a constantes estáticas",
+        "hora": "11:53",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/af716441f4e474cf90c9ba782997306111bf08a2"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "0e5190e",
+        "mensaje": "Añadir comentarios en las clases, interfaces, impl y Login.",
+        "hora": "12:36",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/0e5190e4a9202b1b74f375b36b20dfaaa0964683"
+      }
+    ],
+    "2026-06-08": [
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "ad1f534",
+        "mensaje": "Añadir comentarios finales",
+        "hora": "13:45",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/ad1f5344904d2fb4b1446b2b17d97661986fd8c4"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "053e179",
+        "mensaje": "1er cambio de permisos: cliente",
+        "hora": "13:49",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/053e179efab1b7716dc1d47069c2594c08482efd"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "a1bd795",
+        "mensaje": "2o cambio: Restringir formulario de alquileres para rol cliente",
+        "hora": "13:53",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/a1bd7952767715433a7fb2ce3d2e3673d9c5f514"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "8760026",
+        "mensaje": "Mostrar solo conversor de divisas en Vehículos para clientes",
+        "hora": "13:58",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/876002623c531320b2ac86c5e94c727a92de13c4"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "b29d255",
+        "mensaje": "Usar LEFT JOIN en alquileres para admitir empleado_id nulo",
+        "hora": "14:04",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/b29d255c33c4c98b410e40921138552bf707dcf1"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "abe5094",
+        "mensaje": "Revert \"Usar LEFT JOIN en alquileres para admitir empleado_id nulo\"",
+        "hora": "14:06",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/abe5094369007ed6dd46340364e85e572ae880aa"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "57c484c",
+        "mensaje": "Perfeccionar TABLAS",
+        "hora": "14:07",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/57c484cd6d7ba772f3314833ccd7fd18acc01a64"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "d007ef5",
+        "mensaje": "Corregir nombres de columnas en listarTodos de AlquilerDAOImpl",
+        "hora": "14:14",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/d007ef58fed9bb96252b6bd3ed21d47a13d62702"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "52faafc",
+        "mensaje": "Restricción: no deja crear un nuevo alquiler si el vehículo no está d…",
+        "hora": "14:25",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/52faafcde8d10a67638086ea5cbad6a9ab1a126c"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "9b1fbf3",
+        "mensaje": "Modificación eliminar: si se elimina un alquiler, se libera el vehículo",
+        "hora": "14:29",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/9b1fbf3d7fa757daa378d66dd2a9f5b091cafcea"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "733022e",
+        "mensaje": "Elimino archivos .class innecesarios y adjunto documentación con enla…",
+        "hora": "14:54",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/733022e88bb8bb871a2b8bf1f8b585464d43120d"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "9a1d2a7",
+        "mensaje": "Documentación final",
+        "hora": "15:02",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/9a1d2a74b910ac938a03e27be95b7b5a09b6aa19"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "19806ca",
+        "mensaje": "Ventana principal + rentacar.sql completos y revisados",
+        "hora": "15:11",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/19806caf9b866b85c7e9d44c3a7a9e9854f50808"
+      }
+    ],
+    "2026-06-09": [
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "4edeeb7",
+        "mensaje": "Fix problema nulos en Alquiler",
+        "hora": "12:13",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/4edeeb71b69ce1ec412ac5e3daa46aea5497760c"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "ecc0d89",
+        "mensaje": "ComboBox para mayor eficiencia en Alquileres",
+        "hora": "12:31",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/ecc0d8945bbd4754f08a5560c9b658b498db0515"
+      },
+      {
+        "repo": "Rentacar_LuciaMelero",
+        "sha": "e44f2c1",
+        "mensaje": "Eliminar carpetas y librerías innecesarias",
+        "hora": "17:17",
+        "url": "https://github.com/luciamelerof/Rentacar_LuciaMelero/commit/e44f2c1092a2239567f2c0bd75355001639265d0"
+      }
+    ],
+    "2026-09-17": [
+      {
+        "repo": "Practica_Web1_Despliegue",
+        "sha": "9879a2f",
+        "mensaje": "Initial commit",
+        "hora": "12:04",
+        "url": "https://github.com/luciamelerof/Practica_Web1_Despliegue/commit/9879a2f0402d97b30dd2d0169334c351d5b4f650"
+      },
+      {
+        "repo": "Practica_Web1_Despliegue",
+        "sha": "73da3b6",
+        "mensaje": "Upload my files (index, style, script)",
+        "hora": "12:07",
+        "url": "https://github.com/luciamelerof/Practica_Web1_Despliegue/commit/73da3b6f6c8f63b7336174ffa67eb2186681b49d"
+      },
+      {
+        "repo": "Practica_Web1_Despliegue",
+        "sha": "a6332e2",
+        "mensaje": "Update my name: index.html",
+        "hora": "12:15",
+        "url": "https://github.com/luciamelerof/Practica_Web1_Despliegue/commit/a6332e2b98116ef34614525fa2a37770d7fcc902"
+      },
+      {
+        "repo": "Practica_Web1_Despliegue",
+        "sha": "059d6e1",
+        "mensaje": "Update color: style.css",
+        "hora": "12:21",
+        "url": "https://github.com/luciamelerof/Practica_Web1_Despliegue/commit/059d6e15fdecb1281b94443e5dd83d8a3c0da0ca"
+      }
+    ],
+    "2026-09-21": [
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "9a5159f",
+        "mensaje": "Mi primer commit de prueba",
+        "hora": "13:52",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/9a5159f7b930e0a6090ffc3b55f7b57765cc5569"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "4edaa53",
+        "mensaje": "Prueba errores 404",
+        "hora": "14:22",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/4edaa53c334c029e249440c68f1b3bfc5a91eda0"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "eeb8cde",
+        "mensaje": "Añado index a la carpeta \"Cosa\"",
+        "hora": "14:25",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/eeb8cde1256faf6eefecdbba67182b7767791bdc"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "74751fe",
+        "mensaje": "Comentario explicativo sobre cómo entrar en una carpeta dentro de la …",
+        "hora": "14:28",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/74751fe418edc76fe9119e550b81d7cecc8f6636"
+      }
+    ],
+    "2026-09-22": [
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "5642f7b",
+        "mensaje": "My first code JS",
+        "hora": "09:37",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/5642f7b43cc9f8d3e3fbf84f1bb819a613d5411a"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "85332e7",
+        "mensaje": "Var,  let, const and conditionals",
+        "hora": "10:26",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/85332e727eaa5b2dcb080ddcef1d0934120e73a4"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "f6dee50",
+        "mensaje": "HashMap, Arrays...",
+        "hora": "11:08",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/f6dee50ed628c79adcd7d4d73e030dc9f67782bc"
+      }
+    ],
+    "2026-09-25": [
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "b5dff82",
+        "mensaje": "Mi segunda clase",
+        "hora": "09:52",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/b5dff827547357679058fff779bbe00f079f7327"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "ba2ce3e",
+        "mensaje": "x++ vs ++x",
+        "hora": "10:02",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/ba2ce3e496cc4708cd93909cb80d93a795cf1e0e"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "5b93f4f",
+        "mensaje": "My first for in JS",
+        "hora": "10:22",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/5b93f4fa6afef9ce1186c3a6603ebac759f85e4f"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "bf52609",
+        "mensaje": "Fixing HTML",
+        "hora": "10:23",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/bf52609ee35780af6418489792b2083449eaf8f3"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "c802b03",
+        "mensaje": "Changing name HTML",
+        "hora": "10:26",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/c802b0358787e5e4064f451a0efb5e31181d6083"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "ad38908",
+        "mensaje": "Solution exercise",
+        "hora": "10:40",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/ad3890816a692aa58bf6cdfa7a9a4b4b06cce7ef"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "d7a7e37",
+        "mensaje": "multiplicar",
+        "hora": "10:59",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/d7a7e37cee30bf64d030a151e15259a7b23f4a7b"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "c62027a",
+        "mensaje": "Bucles",
+        "hora": "11:02",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/c62027a165ec88e29bea2184a09c7578845355b7"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "cbe1188",
+        "mensaje": "Cambiando formato del console.log al moderno",
+        "hora": "11:06",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/cbe1188fb59e3842747a3ad65d765f2028a3b4aa"
+      }
+    ],
+    "2026-09-29": [
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "6fbc501",
+        "mensaje": "Apuntes + Ejercicio 1,2,3 bucles",
+        "hora": "10:03",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/6fbc501d5915c1d7e1c8d10e911fdf6490481465"
+      }
+    ],
+    "2026-10-06": [
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "bfca666",
+        "mensaje": "Class Exercises",
+        "hora": "17:41",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/bfca6665827fb0be248d18c07cbdf70db21fbbfd"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "4c7cc2c",
+        "mensaje": "Crea archivos practica object",
+        "hora": "17:43",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/4c7cc2c35624989b2037cf58a14b6a12b01f4b9d"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "bd10793",
+        "mensaje": "Hago los métodos y pruebas de Object Date",
+        "hora": "18:40",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/bd1079361bb2423834aaed8ef53d46e382733ba4"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "22f03d8",
+        "mensaje": "Creo archivo ZIP para enviar código",
+        "hora": "18:41",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/22f03d85c7a4e815ab357b973b34c3db63e9843b"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "d4dfa9a",
+        "mensaje": "Arreglo errores de sintaxis y elimino zip para crear una carpeta zip …",
+        "hora": "18:49",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/d4dfa9ac3f1f9352f48b760517333252c56775ae"
+      }
+    ],
+    "2026-10-07": [
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "e7ad223",
+        "mensaje": "Adjunto enlace a mi repositorio en documento formato .txt",
+        "hora": "11:59",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/e7ad223abdcec8abe2788d428b71d65ef46905c7"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "da1b202",
+        "mensaje": "Añado comentarios para aclarar propiedades de Date",
+        "hora": "12:09",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/da1b202efd62a8169b85fd659c9dce13d90e9128"
+      }
+    ],
+    "2026-10-13": [
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "f7b1e34",
+        "mensaje": "Tarea 2: carrito de la compra",
+        "hora": "09:24",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/f7b1e34a6e441dd1bebbdad5c4502e60f3580285"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "c4a73ef",
+        "mensaje": "Correciones Entrega 2",
+        "hora": "11:01",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/c4a73effe42ffe6ab08b19544222d3e364f705d6"
+      }
+    ],
+    "2026-10-15": [
+      {
+        "repo": "2DAW_EntornoServidor_Lucia",
+        "sha": "91827ef",
+        "mensaje": "My First Commit",
+        "hora": "17:48",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoServidor_Lucia/commit/91827effa6cce4b4f4f40a43f9a080a572cce4c8"
+      }
+    ],
+    "2026-10-16": [
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "1742d9d",
+        "mensaje": "Adelanto en casa",
+        "hora": "09:42",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/1742d9db81b3c6a9bbdb8e802cd24d5491576355"
+      }
+    ],
+    "2026-10-19": [
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "c5f56e4",
+        "mensaje": "Clase POO + Tarea 3 POO",
+        "hora": "13:08",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/c5f56e40e0a67a58dcd9c3645191b808d9eeb453"
+      },
+      {
+        "repo": "mi-web-ramas",
+        "sha": "82a470c",
+        "mensaje": "Primer commit",
+        "hora": "13:12",
+        "url": "https://github.com/luciamelerof/mi-web-ramas/commit/82a470c21cd34f49f8556cd2dab014d035c1edc7"
+      },
+      {
+        "repo": "mi-web-ramas",
+        "sha": "c08820c",
+        "mensaje": "Añade un cambio desde la segunda copia",
+        "hora": "13:16",
+        "url": "https://github.com/luciamelerof/mi-web-ramas/commit/c08820c09d628254cd324d5c07a1f53502ca0e89"
+      },
+      {
+        "repo": "mi-web-ramas",
+        "sha": "ee025ec",
+        "mensaje": "Añade un cambio desde la original",
+        "hora": "13:20",
+        "url": "https://github.com/luciamelerof/mi-web-ramas/commit/ee025ecda912027b8603db6633b358923fc150bb"
+      },
+      {
+        "repo": "mi-web-ramas",
+        "sha": "4ef59ea",
+        "mensaje": "Resuelve conflicto entre copia y original",
+        "hora": "13:22",
+        "url": "https://github.com/luciamelerof/mi-web-ramas/commit/4ef59ead27538721e1582f46825f5f02cd05cb3d"
+      }
+    ],
+    "2026-10-22": [
+      {
+        "repo": "2DAW_EntornoServidor_Lucia",
+        "sha": "a90ec32",
+        "mensaje": "Practicas POO + arrays",
+        "hora": "13:04",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoServidor_Lucia/commit/a90ec324b2d5c034455f332e720745522e806629"
+      }
+    ],
+    "2026-10-23": [
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "499ccc1",
+        "mensaje": "Prácticas en casa",
+        "hora": "09:57",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/499ccc1d34a9a73248bd9849b48e1c6018275745"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "d4c4ef4",
+        "mensaje": "Añadir clase ExcepcionesCarta para control de excepciones",
+        "hora": "11:10",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/d4c4ef4e86d71337df032828c71a8adbd3426e97"
+      }
+    ],
+    "2026-10-26": [
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "ca7f6a1",
+        "mensaje": "Prácticas examen 1: JS, POO + Clases",
+        "hora": "19:31",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/ca7f6a1e1b2fb5ee29138681e69fcb6773af5ce2"
+      }
+    ],
+    "2026-10-27": [
+      {
+        "repo": "equipo-proyecto",
+        "sha": "7d978c0",
+        "mensaje": "Initial commit",
+        "hora": "08:31",
+        "url": "https://github.com/luciamelerof/equipo-proyecto/commit/7d978c0376db3c692bd6f6452cec757a4b76f088"
+      },
+      {
+        "repo": "equipo-proyecto",
+        "sha": "5f02839",
+        "mensaje": "Crea el archivo de proyecto",
+        "hora": "08:42",
+        "url": "https://github.com/luciamelerof/equipo-proyecto/commit/5f02839b9878ce56ac2f8be502fd3900ffd7ea96"
+      },
+      {
+        "repo": "equipo-proyecto",
+        "sha": "565697b",
+        "mensaje": "Añade Lucía al equipo",
+        "hora": "08:52",
+        "url": "https://github.com/luciamelerof/equipo-proyecto/commit/565697ba34c11cac3d7d8869b271193b47cfb132"
+      },
+      {
+        "repo": "equipo-proyecto",
+        "sha": "210047a",
+        "mensaje": "Merge pull request #1 from luciamelerof/anade-Javier",
+        "hora": "09:00",
+        "url": "https://github.com/luciamelerof/equipo-proyecto/commit/210047adfa2f6c44aed0cb5a229d409997765f73"
+      },
+      {
+        "repo": "equipo-proyecto",
+        "sha": "9baced6",
+        "mensaje": "Merge branch 'main' into anade-lucia",
+        "hora": "09:08",
+        "url": "https://github.com/luciamelerof/equipo-proyecto/commit/9baced6cc9f660ea42ab88d788e830b7a60dba87"
+      },
+      {
+        "repo": "equipo-proyecto",
+        "sha": "1bb4046",
+        "mensaje": "Merge pull request #2 from luciamelerof/anade-lucia",
+        "hora": "09:13",
+        "url": "https://github.com/luciamelerof/equipo-proyecto/commit/1bb4046827884d50182937466ea31163ae00cab5"
+      },
+      {
+        "repo": "equipo-proyecto",
+        "sha": "87911be",
+        "mensaje": "Merge pull request #4 from luciamelerof/anade-objetivos",
+        "hora": "09:36",
+        "url": "https://github.com/luciamelerof/equipo-proyecto/commit/87911bee4092c71ad8d84edf1d46bc7f73bc31f4"
+      },
+      {
+        "repo": "daaigoo21/proyecto-equipo",
+        "sha": "e677fa5",
+        "mensaje": "Añade a Lucía al equipo",
+        "hora": "12:16",
+        "url": "https://github.com/daaigoo21/proyecto-equipo/commit/e677fa52e38381fc1ab5f3e1b6fbbe3e868ca291"
+      },
+      {
+        "repo": "daaigoo21/proyecto-equipo",
+        "sha": "b4decdd",
+        "mensaje": "Merge pull request #1 from daaigoo21/anade-diego",
+        "hora": "12:22",
+        "url": "https://github.com/daaigoo21/proyecto-equipo/commit/b4decdd9c459cf707084bf6aed8b0d888b1715d6"
+      },
+      {
+        "repo": "daaigoo21/proyecto-equipo",
+        "sha": "b95ae67",
+        "mensaje": "Nombre final y sección de objetivos",
+        "hora": "12:29",
+        "url": "https://github.com/daaigoo21/proyecto-equipo/commit/b95ae67fa98a28be61dd6d3e65a6020d24694c06"
+      },
+      {
+        "repo": "equipo-proyecto",
+        "sha": "34f668b",
+        "mensaje": "Propone nuevo nombre del proyecto",
+        "hora": "12:50",
+        "url": "https://github.com/luciamelerof/equipo-proyecto/commit/34f668b20f1bb561ab58206881218a6f53a45c98"
+      },
+      {
+        "repo": "equipo-proyecto",
+        "sha": "1f6c19d",
+        "mensaje": "Merge pull request #6 from luciamelerof/cambia-nombre",
+        "hora": "12:56",
+        "url": "https://github.com/luciamelerof/equipo-proyecto/commit/1f6c19dfc1b78063373479cbe038eb74769b4cd9"
+      },
+      {
+        "repo": "equipo-proyecto",
+        "sha": "fe81d14",
+        "mensaje": "Merge pull request #5 from luciamelerof/anade-diego",
+        "hora": "13:00",
+        "url": "https://github.com/luciamelerof/equipo-proyecto/commit/fe81d14f855989f7caa01197439cc3224c1293b3"
+      }
+    ],
+    "2026-11-03": [
+      {
+        "repo": "2DAW_EntornoServidor_Lucia",
+        "sha": "6991174",
+        "mensaje": "Practising Arrays Exam 1",
+        "hora": "17:36",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoServidor_Lucia/commit/6991174d4cdbc91796d904c4f613d66b931c2770"
+      },
+      {
+        "repo": "2DAW_EntornoServidor_Lucia",
+        "sha": "646249f",
+        "mensaje": "Exercise 1 - echo match + null",
+        "hora": "18:05",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoServidor_Lucia/commit/646249ffe6afa348b15d844f5dcdb4b13e46ca2d"
+      },
+      {
+        "repo": "2DAW_EntornoServidor_Lucia",
+        "sha": "83e257f",
+        "mensaje": "Exercise 2 - foreach",
+        "hora": "18:30",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoServidor_Lucia/commit/83e257fe65c75dec5d27a716d17f12e420f4de3b"
+      },
+      {
+        "repo": "2DAW_EntornoServidor_Lucia",
+        "sha": "253d91f",
+        "mensaje": "Exercise foreach part 2",
+        "hora": "20:00",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoServidor_Lucia/commit/253d91f518f5f5522af9f9dd81bea820bc8f00b5"
+      }
+    ],
+    "2026-11-10": [
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "c55887b",
+        "mensaje": "Starting Unit 2: events + exercises",
+        "hora": "18:48",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/c55887b34beb9e23e674ab950deedc58b657399f"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "24692e5",
+        "mensaje": "Exercise French Deck",
+        "hora": "19:53",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/24692e5d4f9665424ec31bc282981378c126c123"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "bcfccab",
+        "mensaje": "Finishing Deck",
+        "hora": "20:19",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/bcfccab16a10908554b8b54d28eb800e3fef4cc7"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "9e19584",
+        "mensaje": "Fix folder structure",
+        "hora": "20:24",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/9e195843ff7a897374df29204b0ee68ba23269fd"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "5ff4400",
+        "mensaje": "Fixing changes",
+        "hora": "20:26",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/5ff4400d25d836ba85caeaafdc94cb7f807de1be"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "3971ff2",
+        "mensaje": "Animacion fixing methods",
+        "hora": "20:28",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/3971ff2a2aafc842ecde1c299681fe8ac5540a45"
+      }
+    ],
+    "2026-11-12": [
+      {
+        "repo": "PHP",
+        "sha": "a71a43c",
+        "mensaje": "first commit",
+        "hora": "13:42",
+        "url": "https://github.com/luciamelerof/PHP/commit/a71a43c84bc559fe43e29c71ecbe1da47ef93038"
+      },
+      {
+        "repo": "PHP",
+        "sha": "9a33139",
+        "mensaje": "Formularios en un fichero",
+        "hora": "14:39",
+        "url": "https://github.com/luciamelerof/PHP/commit/9a33139a6d4c6b9b36a88213c39add1616d0e2a4"
+      },
+      {
+        "repo": "recall",
+        "sha": "8943865",
+        "mensaje": "Initial commit",
+        "hora": "20:01",
+        "url": "https://github.com/luciamelerof/recall/commit/8943865a7872bc4529c041aa6e06d6eb509f8e3b"
+      },
+      {
+        "repo": "recall",
+        "sha": "a9f4686",
+        "mensaje": "Add question bank with localStorage persistence",
+        "hora": "20:13",
+        "url": "https://github.com/luciamelerof/recall/commit/a9f4686a4e94bd6321c381af3b0b5e8ed943160a"
+      },
+      {
+        "repo": "recall",
+        "sha": "203b378",
+        "mensaje": "Merge branch 'main' of https://github.com/luciamelerof/recall",
+        "hora": "20:14",
+        "url": "https://github.com/luciamelerof/recall/commit/203b37821c2778e86a8591edfca791423b91e1cd"
+      },
+      {
+        "repo": "recall",
+        "sha": "3d6a984",
+        "mensaje": "Generate random quizzes by topic",
+        "hora": "20:17",
+        "url": "https://github.com/luciamelerof/recall/commit/3d6a984a18043ded8b4ef552d64d714c624cf517"
+      },
+      {
+        "repo": "recall",
+        "sha": "728a2c9",
+        "mensaje": "Add question bank with localStorage persistence",
+        "hora": "20:24",
+        "url": "https://github.com/luciamelerof/recall/commit/728a2c9c5720419b106003b3646c8e554e43c070"
+      },
+      {
+        "repo": "recall",
+        "sha": "91de5d2",
+        "mensaje": "Auto-mark answers with fuzzy matching",
+        "hora": "20:29",
+        "url": "https://github.com/luciamelerof/recall/commit/91de5d2f6d403e154651c2a7655c748e2bfd0506"
+      },
+      {
+        "repo": "recall",
+        "sha": "871e4b2",
+        "mensaje": "Add teacher review and topic statistics",
+        "hora": "20:31",
+        "url": "https://github.com/luciamelerof/recall/commit/871e4b2c88acfcd4ca2d21de5b4ac2a664bdb5f6"
+      },
+      {
+        "repo": "recall",
+        "sha": "6bfc283",
+        "mensaje": "Add sample questions and README",
+        "hora": "20:35",
+        "url": "https://github.com/luciamelerof/recall/commit/6bfc283769406ee0b4948df2281218a727905640"
+      },
+      {
+        "repo": "recall",
+        "sha": "e8285bb",
+        "mensaje": "Redesign as a school exercise book",
+        "hora": "20:44",
+        "url": "https://github.com/luciamelerof/recall/commit/e8285bbd14dc1be80a17184618340a8325108c48"
+      }
+    ],
+    "2026-11-13": [
+      {
+        "repo": "recall",
+        "sha": "c3392f9",
+        "mensaje": "Add Docker environment with PHP and MySQL",
+        "hora": "11:39",
+        "url": "https://github.com/luciamelerof/recall/commit/c3392f9ff4c91bb4c033f20e41db27436b02ca99"
+      },
+      {
+        "repo": "recall",
+        "sha": "217f383",
+        "mensaje": "Add REST API for questions",
+        "hora": "11:50",
+        "url": "https://github.com/luciamelerof/recall/commit/217f383d109dc5d9997946c27c64bdfba7515295"
+      },
+      {
+        "repo": "recall",
+        "sha": "ca909c2",
+        "mensaje": "Add attempts and results API with server-side marking",
+        "hora": "11:57",
+        "url": "https://github.com/luciamelerof/recall/commit/ca909c22b49250d799585d4162e36c047bf4abf4"
+      },
+      {
+        "repo": "recall",
+        "sha": "f98a754",
+        "mensaje": "Connect frontend to PHP API with localStorage fallback",
+        "hora": "12:21",
+        "url": "https://github.com/luciamelerof/recall/commit/f98a75487cd4e8503526baec2d9316072cdc9f5a"
+      },
+      {
+        "repo": "recall",
+        "sha": "9524e53",
+        "mensaje": "Update README with API, architecture and Docker setup",
+        "hora": "12:23",
+        "url": "https://github.com/luciamelerof/recall/commit/9524e536807e636e9c7c0220b0d33729a29c1343"
+      }
+    ],
+    "2026-11-16": [
+      {
+        "repo": "web-equipo",
+        "sha": "3cf0ff5",
+        "mensaje": "Initial commit",
+        "hora": "08:24",
+        "url": "https://github.com/luciamelerof/web-equipo/commit/3cf0ff5b1269c6dd8e67e2dd892e70365e3b2edd"
+      },
+      {
+        "repo": "web-equipo",
+        "sha": "c2584b2",
+        "mensaje": "Crea la web base y la plantilla de Pull Request",
+        "hora": "08:58",
+        "url": "https://github.com/luciamelerof/web-equipo/commit/c2584b272ddddaa74f6f1162c2379743c68a7018"
+      },
+      {
+        "repo": "web-equipo",
+        "sha": "041327d",
+        "mensaje": "Enlaza la hoja de estilos en la portada",
+        "hora": "09:41",
+        "url": "https://github.com/luciamelerof/web-equipo/commit/041327dbbfd94e9bb718bad875d6245cedd88047"
+      },
+      {
+        "repo": "web-equipo",
+        "sha": "505ea33",
+        "mensaje": "Crea la hoja de estilos",
+        "hora": "09:41",
+        "url": "https://github.com/luciamelerof/web-equipo/commit/505ea33e7aeaccdabd3802a74e541ed1d4cfe232"
+      },
+      {
+        "repo": "web-equipo",
+        "sha": "92b26d3",
+        "mensaje": "Merge pull request #6 from luciamelerof/feature/portada.",
+        "hora": "10:06",
+        "url": "https://github.com/luciamelerof/web-equipo/commit/92b26d3264fcb02750707fa0a461a920101a1cc9"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "ad7b05d",
+        "mensaje": "Exercise french deck finish",
+        "hora": "13:26",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/ad7b05d224b1fe38670691836ec31fc24f858ba2"
+      },
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "7070ab2",
+        "mensaje": "Practising forms JS",
+        "hora": "20:11",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/7070ab279a70650f6893772a5976da77c814eae4"
+      }
+    ],
+    "2026-11-17": [
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "6215a5e",
+        "mensaje": "17/11/2026: exam 2 practises",
+        "hora": "10:50",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/6215a5eaf3a57ed63e084c8622dffc4a1006e54a"
+      },
+      {
+        "repo": "PHP",
+        "sha": "9e182da",
+        "mensaje": "Validation of files",
+        "hora": "14:23",
+        "url": "https://github.com/luciamelerof/PHP/commit/9e182daa8b41b7dbc7de99f10b3475bbfc7b84ff"
+      }
+    ],
+    "2026-11-18": [
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "c8e4ddf",
+        "mensaje": "Unit 2 PDF + DOM exercise",
+        "hora": "19:41",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/c8e4ddf2765134d0ff9ff2245a713f030e97f094"
+      },
+      {
+        "repo": "luciamelerof",
+        "sha": "0534b4f",
+        "mensaje": "Initial commit",
+        "hora": "20:13",
+        "url": "https://github.com/luciamelerof/luciamelerof/commit/0534b4f7a5e9061932a59b4f2f9bb6040c0a246a"
+      },
+      {
+        "repo": "luciamelerof",
+        "sha": "2618cfd",
+        "mensaje": "Add profile README",
+        "hora": "20:29",
+        "url": "https://github.com/luciamelerof/luciamelerof/commit/2618cfdeae938c5dc14aa7a696b1b97d12352250"
+      }
+    ],
+    "2026-11-19": [
+      {
+        "repo": "web-equipo",
+        "sha": "71c4060",
+        "mensaje": "Prepara la versión 1.0.0",
+        "hora": "10:26",
+        "url": "https://github.com/luciamelerof/web-equipo/commit/71c406015a621298de1d664aad3960826e1f1762"
+      },
+      {
+        "repo": "web-equipo",
+        "sha": "b70403b",
+        "mensaje": "Merge pull request #8 from luciamelerof/release/1.0.0",
+        "hora": "10:37",
+        "url": "https://github.com/luciamelerof/web-equipo/commit/b70403b07eb6361dfc052006723073ce9a18d30d"
+      },
+      {
+        "repo": "itsjustherain/web-equipo-tbd",
+        "sha": "6777359",
+        "mensaje": "Activa la galería",
+        "hora": "11:30",
+        "url": "https://github.com/itsjustherain/web-equipo-tbd/commit/677735925dbcee3aab2008885412bbef9f1fe80f"
+      },
+      {
+        "repo": "PHP",
+        "sha": "f0c4022",
+        "mensaje": "Read files",
+        "hora": "14:25",
+        "url": "https://github.com/luciamelerof/PHP/commit/f0c4022b7a006c67c4075842dd1d503745b5e81e"
+      }
+    ],
+    "2026-11-22": [
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "9d18db1",
+        "mensaje": "Practising for exam 2",
+        "hora": "19:40",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/9d18db1363a49b15522e0b21cdea987749005e12"
+      }
+    ],
+    "2026-11-23": [
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "3ffd578",
+        "mensaje": "2 exercises: list of exercises (Unit 2 EVENTS AND FORMS)",
+        "hora": "22:25",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/3ffd578a491d5e41da55f7fa73991e46fa72c579"
+      }
+    ],
+    "2026-11-24": [
+      {
+        "repo": "PHP",
+        "sha": "98b3ac8",
+        "mensaje": "Create Directories",
+        "hora": "12:54",
+        "url": "https://github.com/luciamelerof/PHP/commit/98b3ac827158e71f68eedb6d3ce13243a4cb1350"
+      }
+    ],
+    "2026-11-25": [
+      {
+        "repo": "PHP",
+        "sha": "a3bb434",
+        "mensaje": "CRUD PHP",
+        "hora": "14:02",
+        "url": "https://github.com/luciamelerof/PHP/commit/a3bb43420d8f3bf9a3465dbc2a2136a332110340"
+      }
+    ],
+    "2026-12-01": [
+      {
+        "repo": "PHP",
+        "sha": "6a92c7c",
+        "mensaje": "XML create, delete, edit",
+        "hora": "12:22",
+        "url": "https://github.com/luciamelerof/PHP/commit/6a92c7c69ea005b281393b05346b2cf12e812ef2"
+      },
+      {
+        "repo": "luciamelerof",
+        "sha": "11d2999",
+        "mensaje": "Update README to feature projects instead of stats",
+        "hora": "12:31",
+        "url": "https://github.com/luciamelerof/luciamelerof/commit/11d2999f71d67f9a4a06d5e42cfff55f6e56f8e6"
+      },
+      {
+        "repo": "PHP",
+        "sha": "3d64c9e",
+        "mensaje": "Practising XML + PHP",
+        "hora": "14:24",
+        "url": "https://github.com/luciamelerof/PHP/commit/3d64c9e692b9f1159f2cfbd3349afca385f8f4ec"
+      }
+    ],
+    "2026-12-02": [
+      {
+        "repo": "PHP",
+        "sha": "e990d52",
+        "mensaje": "Unit 5: POOin PHP",
+        "hora": "13:38",
+        "url": "https://github.com/luciamelerof/PHP/commit/e990d52a0e3e1f2dc0a9dd0c0d12ecb91f07b4cd"
+      },
+      {
+        "repo": "PHP",
+        "sha": "c150fb3",
+        "mensaje": "require_once access",
+        "hora": "13:45",
+        "url": "https://github.com/luciamelerof/PHP/commit/c150fb3877c92726cb3802c124ba752adc4bdbd8"
+      },
+      {
+        "repo": "luciamelerof.github.io",
+        "sha": "8763efa",
+        "mensaje": "Fase 1: hola mundo y workflow de despliegue en Pages",
+        "hora": "19:24",
+        "url": "https://github.com/luciamelerof/luciamelerof.github.io/commit/8763efa4be6ddf42dcc577384d3de121b9580c2a"
+      },
+      {
+        "repo": "luciamelerof.github.io",
+        "sha": "803def9",
+        "mensaje": "Fase 2: diseño base, variables CSS, fuentes e iconos",
+        "hora": "19:36",
+        "url": "https://github.com/luciamelerof/luciamelerof.github.io/commit/803def9cc3f1865bef76f6480157bb1d12a849c9"
+      },
+      {
+        "repo": "luciamelerof.github.io",
+        "sha": "63be8c9",
+        "mensaje": "Fase 3: calendario con vistas de mes y semana y navegación por teclado",
+        "hora": "19:44",
+        "url": "https://github.com/luciamelerof/luciamelerof.github.io/commit/63be8c9370ce0b1237aff0b7bb5197107871784d"
+      },
+      {
+        "repo": "luciamelerof.github.io",
+        "sha": "7ab860d",
+        "mensaje": "Fase 4: entradas con localStorage, panel del día, urgencia y copia de…",
+        "hora": "20:03",
+        "url": "https://github.com/luciamelerof/luciamelerof.github.io/commit/7ab860d815d02c4c5051683bc676e187199aa914"
+      },
+      {
+        "repo": "luciamelerof.github.io",
+        "sha": "76e3178",
+        "mensaje": "Fase 5: GitHub Action que genera los JSON de commits y repos",
+        "hora": "20:07",
+        "url": "https://github.com/luciamelerof/luciamelerof.github.io/commit/76e3178698720de96fc5fd64c7d8fe54c99b3c65"
+      }
+    ]
+  }
+}
