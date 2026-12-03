@@ -4,8 +4,8 @@
   "description": "Calendario personal con commits de GitHub, repositorios, tareas, notas, exámenes y entregas.",
   "lang": "es-ES",
   "dir": "ltr",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": "./index.html",
+  "scope": "./index.html",
   "id": "./",
   "display": "standalone",
   "background_color": "#F3EEE3",
@@ -16,6 +16,6 @@
     { "src": "assets/pwa/icono-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "shortcuts": [
-    { "name": "Nueva entrada", "url": "./?accion=nueva", "icons": [{ "src": "assets/pwa/icono-192.png", "sizes": "192x192" }] }
+    { "name": "Nueva entrada", "url": "./index.html?accion=nueva", "icons": [{ "src": "assets/pwa/icono-192.png", "sizes": "192x192" }] }
   ]
 }

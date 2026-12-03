@@ -7,7 +7,7 @@
 //
 // Al cambiar la lista de archivos, sube VERSION para limpiar la caché antigua.
 
-const VERSION = 'agenda-v2';
+const VERSION = 'agenda-v3';
 const ESPERA_RED_MS = 4000; // tras 4 s sin respuesta se usa la copia
 
 // Lo imprescindible para arrancar offline desde la primera visita
