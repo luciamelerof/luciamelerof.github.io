@@ -7,7 +7,7 @@
 //
 // Al cambiar la lista de archivos, sube VERSION para limpiar la caché antigua.
 
-const VERSION = 'agenda-v1';
+const VERSION = 'agenda-v2';
 const ESPERA_RED_MS = 4000; // tras 4 s sin respuesta se usa la copia
 
 // Lo imprescindible para arrancar offline desde la primera visita
@@ -59,7 +59,7 @@ self.addEventListener('install', (evento) => {
 self.addEventListener('activate', (evento) => {
   evento.waitUntil(
     caches.keys()
-      .then((nombres) => Promise.all(nombres.filter((n) => n !== VERSION).map((n) => caches.delete(n))))
+      .then((nombres) => Promise.all(nombres.filter((n) => n.startsWith('agenda-v') && n !== VERSION).map((n) => caches.delete(n))))
       .then(() => self.clients.claim()),
   );
 });
