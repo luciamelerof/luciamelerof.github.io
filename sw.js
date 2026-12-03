@@ -7,7 +7,7 @@
 //
 // Al cambiar la lista de archivos, sube VERSION para limpiar la caché antigua.
 
-const VERSION = 'agenda-v3';
+const VERSION = 'agenda-v4';
 const ESPERA_RED_MS = 4000; // tras 4 s sin respuesta se usa la copia
 
 // Lo imprescindible para arrancar offline desde la primera visita
@@ -71,6 +71,11 @@ self.addEventListener('fetch', (evento) => {
 
   // Solo GET y solo de esta misma web (GitHub, Moodle... no se tocan)
   if (request.method !== 'GET' || url.origin !== self.location.origin) return;
+
+  // Este SW está en la raíz, así que su zona es todo el dominio. La agenda demo
+  // (/agenda-demo/) es otra app con su propio SW: no se toca, para no servirle
+  // nunca la portada de esta web como respaldo.
+  if (url.pathname.startsWith('/agenda-demo/') || url.pathname === '/agenda-demo') return;
 
   evento.respondWith(primeroLaRed(request));
 });
