@@ -1166,6 +1166,309 @@
         "mensaje": "Fase 5: GitHub Action que genera los JSON de commits y repos",
         "hora": "20:07",
         "url": "https://github.com/luciamelerof/luciamelerof.github.io/commit/76e3178698720de96fc5fd64c7d8fe54c99b3c65"
+      },
+      {
+        "repo": "luciamelerof.github.io",
+        "sha": "931419c",
+        "mensaje": "Fase 6: heatmap de commits, commits por día, racha y repositorios",
+        "hora": "20:17",
+        "url": "https://github.com/luciamelerof/luciamelerof.github.io/commit/931419cf07f5221b3eabaa9f5f71975192672b25"
+      },
+      {
+        "repo": "luciamelerof.github.io",
+        "sha": "aab87d2",
+        "mensaje": "Fase 7: Ctrl+K con lenguaje natural y búsqueda, atajos, festivos, .ic…",
+        "hora": "20:55",
+        "url": "https://github.com/luciamelerof/luciamelerof.github.io/commit/aab87d2ccb833feaabaab40798267e1e357e0087"
+      },
+      {
+        "repo": "luciamelerof.github.io",
+        "sha": "b21fe62",
+        "mensaje": "Fase 8: PWA instalable y offline, iconos, README y pulido de accesibi…",
+        "hora": "20:59",
+        "url": "https://github.com/luciamelerof/luciamelerof.github.io/commit/b21fe62bbb642f3f922c5e0af651d227fe2f5a15"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "f8266d6",
+        "mensaje": "Fase 1: hola mundo y workflow de despliegue en Pages",
+        "hora": "21:23",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/f8266d616466bb8aa5ece1548c691a59bcecc102"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "e32429a",
+        "mensaje": "Fase 2: diseño base móvil primero, navegación inferior y tema",
+        "hora": "21:36",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/e32429aecaccd84ce2ae6b2a8b51a6424760fd49"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "968d2cb",
+        "mensaje": "Fase 3: vistas Hoy (tira semanal y agenda) y Calendario con gestos",
+        "hora": "21:48",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/968d2cbe5913423e5d253c6588169b3ae52a8dd3"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "37c1974",
+        "mensaje": "Fase 4: entradas con fecha de completado, paneles inferiores, desliza…",
+        "hora": "21:57",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/37c1974309c7519ce9f2aee1b718cd6d1416897a"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "9012066",
+        "mensaje": "Fase 5: heatmap de tareas hechas, racha y resumen del día y la semana",
+        "hora": "22:09",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/9012066c0783ad82fed8590db6bc958e9fc808c5"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "4a8cdae",
+        "mensaje": "Fase 6: bienvenida, ajustes, copias de seguridad y recordatorio",
+        "hora": "22:13",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/4a8cdae9e3b234de6a8a43ddd0ff0523d38bf4a4"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "c711e6c",
+        "mensaje": "Fase 7: añadir escribiendo, Ctrl+K, festivos por comunidad, Google Ca…",
+        "hora": "22:24",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/c711e6cbed8ab96062fd537106a77e00797dbcb9"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "bcda506",
+        "mensaje": "Fase 8: PWA instalable y sin conexión en la subcarpeta, iconos y README",
+        "hora": "22:30",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/bcda5061904cdbefb8fdb2a7a4500afa106852ee"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "9f31ac2",
+        "mensaje": "Fase 9: sincronización cifrada entre dispositivos con código (Cloudfl…",
+        "hora": "22:43",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/9f31ac29544a8034ef527612c3fb796ffa19e1da"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "a5478b2",
+        "mensaje": "Fase 10: widget para el escritorio (Lively Wallpaper) con sincronización",
+        "hora": "22:51",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/a5478b26ca94fc1107e78307a3351227dc724ea8"
+      }
+    ],
+    "2026-12-03": [
+      {
+        "repo": "agenda-demo",
+        "sha": "15c9e3c",
+        "mensaje": "Bienvenida: solo aparece una vez y \"Saltar\" lleva a Ajustes para pone…",
+        "hora": "09:13",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/15c9e3c787cadcf98fb5bceeb87f8fc7ced30cd8"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "651a6ef",
+        "mensaje": "Arreglo: el enlace del widget no aparecía (archivos viejos en caché) …",
+        "hora": "09:33",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/651a6ef0d2211ab48f32abc8da182f20f74a0b27"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "5c2af5c",
+        "mensaje": "Widget: la configuración se ve en cualquier tamaño de pantalla",
+        "hora": "09:38",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/5c2af5cc3a771d5244b29a5ae4f7f2f31bc191e1"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "ba5241a",
+        "mensaje": "Activar la sincronización en la web publicada (dirección del servidor)",
+        "hora": "09:45",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/ba5241af2d52411fdc1a41f5e998a36bb95808d7"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "998c130",
+        "mensaje": "Widget: todo cabe en pantalla sin desplazarse y el resumen solo sale …",
+        "hora": "10:07",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/998c130063d028b0996f227487b9596ec74eff24"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "6e3b56c",
+        "mensaje": "Seguridad y datos: CSP, copia de datos dañados, almacenamiento persis…",
+        "hora": "10:18",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/6e3b56cad158bfb71bd16ce5e3090d06be95e5a3"
+      },
+      {
+        "repo": "luciamelerof.github.io",
+        "sha": "36b8ef7",
+        "mensaje": "Service worker: no borrar las cachés de la agenda demo",
+        "hora": "10:20",
+        "url": "https://github.com/luciamelerof/luciamelerof.github.io/commit/36b8ef7528bce967f8901600b25c82be4303cc95"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "5aa19de",
+        "mensaje": "Widget: añadir guarda en el día elegido, indicador «Añadir a» y el dí…",
+        "hora": "10:32",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/5aa19de6fe105b9f518f3fa6f0ffb9f32f3e3a88"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "ec4422e",
+        "mensaje": "Guía de uso en PDF (instalación y seguridad) y enlace en Ajustes",
+        "hora": "10:45",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/ec4422e0540109112cc69aaeca265a0c2d926d33"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "d5fd056",
+        "mensaje": "Icono y favicon nuevos (hoja de agenda) con versión maskable, modo os…",
+        "hora": "10:49",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/d5fd056d22adb2859ef2c81b83919c4d530e6820"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "a2fa572",
+        "mensaje": "Widget: los cambios de otros dispositivos llegan en 30 s o al pasar e…",
+        "hora": "11:10",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/a2fa5729a36a0cd754ca0e515c257e0957fc9462"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "f45820b",
+        "mensaje": "Widget: botón para borrar cada tarea, con Deshacer",
+        "hora": "12:13",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/f45820b798dad05e92bd1aa87794691d1ba3c3ca"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "8bf03a8",
+        "mensaje": "Lanzamiento: guía sin huecos, Open Graph, README, licencia MIT, aviso…",
+        "hora": "12:58",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/8bf03a8b16475e0349130ee90f97548771026e1f"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "a7c14d0",
+        "mensaje": "Widget: botón de claro/oscuro y fondo del escritorio a juego con el tema",
+        "hora": "13:12",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/a7c14d017abe3da17682166b5a32f05be4770b18"
+      },
+      {
+        "repo": "luciamelerof.github.io",
+        "sha": "40dcb0a",
+        "mensaje": "App personal: limitar su zona a index.html para no abarcar agenda-demo",
+        "hora": "13:27",
+        "url": "https://github.com/luciamelerof/luciamelerof.github.io/commit/40dcb0a23ba79aa7f2bc3f3253857aff27d2c443"
+      },
+      {
+        "repo": "luciamelerof",
+        "sha": "e4406a0",
+        "mensaje": "Add Agenda app promotion to README",
+        "hora": "13:31",
+        "url": "https://github.com/luciamelerof/luciamelerof/commit/e4406a02eb33af7658ba5d517b3d806a2fb09de4"
+      },
+      {
+        "repo": "luciamelerof",
+        "sha": "473e927",
+        "mensaje": "Fix header formatting in README.md",
+        "hora": "13:32",
+        "url": "https://github.com/luciamelerof/luciamelerof/commit/473e9276faa60e0fdf3c863cbe34cb85879074c1"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "177a12b",
+        "mensaje": ".md para Claude",
+        "hora": "18:11",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/177a12bb87b87c14d85f2b55d213803628dbc5f6"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "8dffc9e",
+        "mensaje": "docs: hoja de ruta por fases, comandos de Claude Code y estado del pr…",
+        "hora": "18:34",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/8dffc9e56979a0213b2749503145c1abe47f55bb"
+      },
+      {
+        "repo": "luciamelerof.github.io",
+        "sha": "cade3bc",
+        "mensaje": "Service worker: no interceptar /agenda-demo/ (instalaba la web raíz) …",
+        "hora": "18:49",
+        "url": "https://github.com/luciamelerof/luciamelerof.github.io/commit/cade3bcb71f5c6dd9ff521a4af651fa0911fb522"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "1883b39",
+        "mensaje": "PWA: id fijo /agenda-demo/, scope explícito del SW, nombre Folio y ca…",
+        "hora": "18:50",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/1883b3955f9000ea21a1a81e8408255abd413347"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "b520c5a",
+        "mensaje": "PWA: vuelve al nombre \"Agenda\" (manifest y apple title) y caché v18",
+        "hora": "19:01",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/b520c5ae61067675f84081be5398ee60d54f1387"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "84b4308",
+        "mensaje": "Sync: valida las entradas remotas con validarEntradas antes de mezcla…",
+        "hora": "19:15",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/84b4308b9581953a99ea86f1c44388e83d1a48fc"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "f18b5df",
+        "mensaje": "docs: estado del proyecto (caché v19, sync validada, bug de iconos ce…",
+        "hora": "19:16",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/f18b5df4bc570f0a3b9c08283af8056836fb20f3"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "e83178a",
+        "mensaje": "Validación: repara antes de descartar, fechas reales, instantes norma…",
+        "hora": "19:35",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/e83178a22cae042cb8aac20277d41ecd3c544c1b"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "c81118d",
+        "mensaje": "docs: estado del proyecto (caché v20, .ics validado, nuevos pendientes)",
+        "hora": "19:36",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/c81118d64a5b730aff46535b300dcaffa34425b5"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "b4d2c52",
+        "mensaje": "Sync: copia aparte y aviso al descartar entradas remotas, con poda, t…",
+        "hora": "20:02",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/b4d2c522a5b1c9f9cc189051a5e7ecb1c1dbab01"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "87386f1",
+        "mensaje": "docs: estado del proyecto (caché v21, copias de sync podadas y con tope)",
+        "hora": "20:06",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/87386f152db6256817f2829b3f18b67f11180533"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "2fe58ba",
+        "mensaje": "docs: cierre de la fase 1 (auditoría en verde) y paso a la fase 2",
+        "hora": "20:18",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/2fe58baa86368a7810a05effd8df714969a6fd6d"
+      },
+      {
+        "repo": "agenda-demo",
+        "sha": "5096155",
+        "mensaje": "docs: fase 2 sin cambio de esquema (decisión modelo de datos, opción A)",
+        "hora": "20:29",
+        "url": "https://github.com/luciamelerof/agenda-demo/commit/509615524a9e1d0b00673687d0b6880dd6dfe853"
       }
     ]
   }
