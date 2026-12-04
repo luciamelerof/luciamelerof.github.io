@@ -1,5 +1,17 @@
 [
   {
+    "nombre": "luciamelerof.github.io",
+    "descripcion": "Agenda personal en forma de calendario: commits diarios de GitHub en heatmap, mis repositorios, tareas, notas, exámenes y entregas. HTML, CSS y JS vanilla.",
+    "url": "https://github.com/luciamelerof/luciamelerof.github.io",
+    "lenguaje": "JavaScript",
+    "colorLenguaje": "#f1e05a",
+    "ultimoPush": "2026-12-04T01:04:47Z",
+    "estrellas": 2,
+    "fork": false,
+    "archivado": false,
+    "propio": true
+  },
+  {
     "nombre": "agenda-demo",
     "descripcion": "",
     "url": "https://github.com/luciamelerof/agenda-demo",
@@ -7,18 +19,6 @@
     "colorLenguaje": "#f1e05a",
     "ultimoPush": "2026-12-03T19:29:11Z",
     "estrellas": 3,
-    "fork": false,
-    "archivado": false,
-    "propio": true
-  },
-  {
-    "nombre": "luciamelerof.github.io",
-    "descripcion": "Agenda personal en forma de calendario: commits diarios de GitHub en heatmap, mis repositorios, tareas, notas, exámenes y entregas. HTML, CSS y JS vanilla.",
-    "url": "https://github.com/luciamelerof/luciamelerof.github.io",
-    "lenguaje": "JavaScript",
-    "colorLenguaje": "#f1e05a",
-    "ultimoPush": "2026-12-03T17:49:54Z",
-    "estrellas": 2,
     "fork": false,
     "archivado": false,
     "propio": true
