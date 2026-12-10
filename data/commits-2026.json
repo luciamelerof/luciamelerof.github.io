@@ -1479,6 +1479,22 @@
         "hora": "20:33",
         "url": "https://github.com/luciamelerof/PHP/commit/d3a437e9446403a61f46387e3e743214571cdaa4"
       }
+    ],
+    "2026-12-09": [
+      {
+        "repo": "PHP",
+        "sha": "94bffb4",
+        "mensaje": "Abstract classes, interfaces PHP",
+        "hora": "13:02",
+        "url": "https://github.com/luciamelerof/PHP/commit/94bffb4a9fa7a3b16c3b838ffb24f1a65ef75177"
+      },
+      {
+        "repo": "PHP",
+        "sha": "d627030",
+        "mensaje": "Studying Unit 4",
+        "hora": "21:48",
+        "url": "https://github.com/luciamelerof/PHP/commit/d6270307662341a0d4ebce640895140ac10a4b77"
+      }
     ]
   }
 }
