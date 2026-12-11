@@ -1504,6 +1504,15 @@
         "hora": "14:19",
         "url": "https://github.com/luciamelerof/PHP/commit/cc803b53c8c68e26f92c5a15fcc365435fc1dc81"
       }
+    ],
+    "2026-12-11": [
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "86bcad0",
+        "mensaje": "Finish unit 02 and starting Unit 03: AJAX",
+        "hora": "10:38",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/86bcad014bf5bd00ae55381bb1c3d02ae8dbb31f"
+      }
     ]
   }
 }
