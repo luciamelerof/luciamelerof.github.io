@@ -1513,6 +1513,15 @@
         "hora": "10:38",
         "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/86bcad014bf5bd00ae55381bb1c3d02ae8dbb31f"
       }
+    ],
+    "2026-12-14": [
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "5072514",
+        "mensaje": "Ajax + php",
+        "hora": "12:57",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/50725141789640b217587d7a35f3c289cbe04422"
+      }
     ]
   }
 }

@@ -1,24 +1,24 @@
 [
   {
-    "nombre": "luciamelerof.github.io",
-    "descripcion": "Agenda personal en forma de calendario: commits diarios de GitHub en heatmap, mis repositorios, tareas, notas, exámenes y entregas. HTML, CSS y JS vanilla.",
-    "url": "https://github.com/luciamelerof/luciamelerof.github.io",
-    "lenguaje": "JavaScript",
-    "colorLenguaje": "#f1e05a",
-    "ultimoPush": "2026-12-13T04:24:28Z",
-    "estrellas": 2,
-    "fork": false,
-    "archivado": false,
-    "propio": true
-  },
-  {
     "nombre": "2DAW_EntornoCliente_Lucia",
     "descripcion": "Prácticas / estudio JavaScript/CSS/HTML 2º DAW 26-27.",
     "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia",
     "lenguaje": "JavaScript",
     "colorLenguaje": "#f1e05a",
-    "ultimoPush": "2026-12-11T09:38:34Z",
+    "ultimoPush": "2026-12-14T11:57:45Z",
     "estrellas": 0,
+    "fork": false,
+    "archivado": false,
+    "propio": true
+  },
+  {
+    "nombre": "luciamelerof.github.io",
+    "descripcion": "Agenda personal en forma de calendario: commits diarios de GitHub en heatmap, mis repositorios, tareas, notas, exámenes y entregas. HTML, CSS y JS vanilla.",
+    "url": "https://github.com/luciamelerof/luciamelerof.github.io",
+    "lenguaje": "JavaScript",
+    "colorLenguaje": "#f1e05a",
+    "ultimoPush": "2026-12-13T21:31:57Z",
+    "estrellas": 2,
     "fork": false,
     "archivado": false,
     "propio": true
