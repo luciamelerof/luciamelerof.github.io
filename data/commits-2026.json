@@ -1522,6 +1522,15 @@
         "hora": "12:57",
         "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/50725141789640b217587d7a35f3c289cbe04422"
       }
+    ],
+    "2026-12-15": [
+      {
+        "repo": "2DAW_EntornoCliente_Lucia",
+        "sha": "259c7f8",
+        "mensaje": "Practise: AJAX + XML",
+        "hora": "17:22",
+        "url": "https://github.com/luciamelerof/2DAW_EntornoCliente_Lucia/commit/259c7f8c6d86eaa943403f2105ca4e8da53203b3"
+      }
     ]
   }
 }
